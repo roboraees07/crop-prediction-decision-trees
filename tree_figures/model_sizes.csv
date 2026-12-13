@@ -1,0 +1,51 @@
+component,class,nodes,leaves,depth,min_samples_leaf
+group tree,Northern Plains,339,170,16.0,30
+group tree,Irrigated Northwest,131,66,8.0,30
+group tree,Corn Belt & Delta,213,107,8.0,10
+group tree,Southern Plains grains,451,226,12.0,10
+group tree,California perennials,45,23,16.0,10
+group tree,Southern cotton belt,83,42,8.0,30
+crop tree (within group),canola,101,51,8.0,30
+crop tree (within group),dry_beans,239,120,12.0,10
+crop tree (within group),spring_wheat,89,45,8.0,60
+crop tree (within group),sugarbeets,259,130,16.0,10
+crop tree (within group),sunflower,77,39,8.0,60
+crop tree (within group),alfalfa,57,29,8.0,30
+crop tree (within group),barley,109,55,8.0,30
+crop tree (within group),potatoes,113,57,14.0,30
+crop tree (within group),corn,95,48,8.0,30
+crop tree (within group),soybeans,103,52,8.0,30
+crop tree (within group),rice,81,41,12.0,10
+crop tree (within group),oats,101,51,11.0,30
+crop tree (within group),sorghum,53,27,12.0,60
+crop tree (within group),winter_wheat,67,34,8.0,30
+crop tree (within group),almonds,11,6,3.0,60
+crop tree (within group),grapes,11,6,3.0,60
+crop tree (within group),cotton,61,31,8.0,30
+crop tree (within group),peanuts,61,31,8.0,30
+crop tree (flat),canola,183,92,12.0,10
+crop tree (flat),dry_beans,279,140,16.0,10
+crop tree (flat),spring_wheat,425,213,16.0,10
+crop tree (flat),sugarbeets,337,169,16.0,10
+crop tree (flat),sunflower,195,98,12.0,30
+crop tree (flat),alfalfa,57,29,8.0,60
+crop tree (flat),barley,371,186,16.0,10
+crop tree (flat),potatoes,141,71,8.0,10
+crop tree (flat),corn,211,106,8.0,10
+crop tree (flat),soybeans,523,262,16.0,10
+crop tree (flat),rice,55,28,12.0,10
+crop tree (flat),oats,417,209,16.0,10
+crop tree (flat),sorghum,219,110,16.0,10
+crop tree (flat),winter_wheat,491,246,16.0,10
+crop tree (flat),almonds,17,9,5.0,60
+crop tree (flat),grapes,11,6,3.0,60
+crop tree (flat),cotton,271,136,16.0,10
+crop tree (flat),peanuts,97,49,15.0,30
+group forest,-,690668,345434,31.9,1
+flat crop forest,-,1293344,646772,32.0,1
+crop forest: Northern Plains,-,336238,168219,24.8,1
+crop forest: Irrigated Northwest,-,151764,75982,21.8,1
+crop forest: Corn Belt & Delta,-,150830,75515,22.7,1
+crop forest: Southern Plains grains,-,135718,67959,22.1,1
+crop forest: California perennials,-,9266,4733,9.2,1
+crop forest: Southern cotton belt,-,81580,40890,22.0,1

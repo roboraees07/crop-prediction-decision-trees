@@ -1,0 +1,136 @@
+Crop tree (within group): 'spring_wheat' vs rest  |  89 nodes, depth 8
+class 1 = spring_wheat, class 0 = other
+
+|--- prev2_crop_group_spring_wheat <= 0.50
+|   |--- prev1_crop_group_soybeans <= 0.50
+|   |   |--- tc_gs_precip_mm <= 340.78
+|   |   |   |--- tc_annual_pet_mm <= 1084.29
+|   |   |   |   |--- tc_gs_vpd_kpa <= 0.94
+|   |   |   |   |   |--- tc_gs_precip_mm <= 329.52
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- tc_gs_precip_mm >  329.52
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- tc_gs_vpd_kpa >  0.94
+|   |   |   |   |   |--- annual_rainfall_mm <= 382.61
+|   |   |   |   |   |   |--- soil_bulk_density_kgm3 <= 1485.00
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- soil_bulk_density_kgm3 >  1485.00
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- annual_rainfall_mm >  382.61
+|   |   |   |   |   |   |--- frost_days <= 147.50
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- frost_days >  147.50
+|   |   |   |   |   |   |   |--- annual_rainfall_mm <= 541.49
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- annual_rainfall_mm >  541.49
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |--- tc_annual_pet_mm >  1084.29
+|   |   |   |   |--- tc_gs_tmin_c <= 7.23
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- tc_gs_tmin_c >  7.23
+|   |   |   |   |   |--- pol_ph <= 6.96
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- pol_ph >  6.96
+|   |   |   |   |   |   |--- hot_days_over35 <= 17.50
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- hot_days_over35 >  17.50
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |--- tc_gs_precip_mm >  340.78
+|   |   |   |--- tc_gs_tmin_c <= 9.34
+|   |   |   |   |--- prev1_crop_group_spring_wheat <= 0.50
+|   |   |   |   |   |--- prev1_crop_group_corn <= 0.50
+|   |   |   |   |   |   |--- tc_annual_water_deficit_mm <= 267.09
+|   |   |   |   |   |   |   |--- tc_gs_tmax_c <= 21.66
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- tc_gs_tmax_c >  21.66
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- tc_annual_water_deficit_mm >  267.09
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- prev1_crop_group_corn >  0.50
+|   |   |   |   |   |   |--- soil_clay_pct <= 27.50
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- soil_clay_pct >  27.50
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- prev1_crop_group_spring_wheat >  0.50
+|   |   |   |   |   |--- tc_coldest_month_tmin_c <= -18.56
+|   |   |   |   |   |   |--- soil_bulk_density_kgm3 <= 1495.00
+|   |   |   |   |   |   |   |--- slope_deg <= 1.40
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- slope_deg >  1.40
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- soil_bulk_density_kgm3 >  1495.00
+|   |   |   |   |   |   |   |--- annual_rainfall_mm <= 604.84
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- annual_rainfall_mm >  604.84
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- tc_coldest_month_tmin_c >  -18.56
+|   |   |   |   |   |   |--- gs_temperature_c <= 15.71
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- gs_temperature_c >  15.71
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |--- tc_gs_tmin_c >  9.34
+|   |   |   |   |--- pol_ph <= 7.57
+|   |   |   |   |   |--- pol_silt_pct <= 10.29
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- pol_silt_pct >  10.29
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- pol_ph >  7.57
+|   |   |   |   |   |--- class: 0
+|   |--- prev1_crop_group_soybeans >  0.50
+|   |   |--- tc_coldest_month_tmin_c <= -15.19
+|   |   |   |--- elevation_m <= 446.00
+|   |   |   |   |--- tc_gs_tmax_c <= 22.33
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- tc_gs_tmax_c >  22.33
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- elevation_m >  446.00
+|   |   |   |   |--- class: 1
+|   |   |--- tc_coldest_month_tmin_c >  -15.19
+|   |   |   |--- class: 0
+|--- prev2_crop_group_spring_wheat >  0.50
+|   |--- prev1_crop_group_corn <= 0.50
+|   |   |--- tc_annual_aet_mm <= 250.50
+|   |   |   |--- class: 0
+|   |   |--- tc_annual_aet_mm >  250.50
+|   |   |   |--- tc_gs_precip_mm <= 306.57
+|   |   |   |   |--- soil_organic_carbon_gkg <= 2.59
+|   |   |   |   |   |--- pol_organic_matter_pct <= 1.08
+|   |   |   |   |   |   |--- soil_bulk_density_kgm3 <= 1485.00
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- soil_bulk_density_kgm3 >  1485.00
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- pol_organic_matter_pct >  1.08
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- soil_organic_carbon_gkg >  2.59
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- tc_gs_precip_mm >  306.57
+|   |   |   |   |--- prev1_crop_group_spring_wheat <= 0.50
+|   |   |   |   |   |--- tc_gs_tmax_c <= 23.05
+|   |   |   |   |   |   |--- prev1_crop_group_sugarbeets <= 0.50
+|   |   |   |   |   |   |   |--- tc_gs_tmin_c <= 6.84
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- tc_gs_tmin_c >  6.84
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- prev1_crop_group_sugarbeets >  0.50
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- tc_gs_tmax_c >  23.05
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- prev1_crop_group_spring_wheat >  0.50
+|   |   |   |   |   |--- tc_gs_vpd_kpa <= 0.94
+|   |   |   |   |   |   |--- tc_gs_soil_moisture_mm <= 28.99
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- tc_gs_soil_moisture_mm >  28.99
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- tc_gs_vpd_kpa >  0.94
+|   |   |   |   |   |   |--- tc_gs_tmax_c <= 23.01
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- tc_gs_tmax_c >  23.01
+|   |   |   |   |   |   |   |--- class: 0
+|   |--- prev1_crop_group_corn >  0.50
+|   |   |--- elevation_m <= 733.00
+|   |   |   |--- tc_gs_vpd_kpa <= 0.97
+|   |   |   |   |--- class: 0
+|   |   |   |--- tc_gs_vpd_kpa >  0.97
+|   |   |   |   |--- class: 0
+|   |   |--- elevation_m >  733.00
+|   |   |   |--- class: 0

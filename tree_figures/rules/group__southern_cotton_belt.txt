@@ -1,0 +1,127 @@
+Group tree: 'Southern cotton belt' vs rest  |  83 nodes, depth 8
+class 1 = Southern cotton belt, class 0 = other
+
+|--- tc_gs_tmin_c <= 14.52
+|   |--- prev2_crop_group_cotton <= 0.50
+|   |   |--- tc_annual_pet_mm <= 1619.56
+|   |   |   |--- tc_gs_precip_mm <= 33.35
+|   |   |   |   |--- pol_available_water_m3m3 <= 0.12
+|   |   |   |   |   |--- pol_organic_matter_pct <= 0.65
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- pol_organic_matter_pct >  0.65
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- pol_available_water_m3m3 >  0.12
+|   |   |   |   |   |--- prev1_crop_group_almonds <= 0.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- prev1_crop_group_almonds >  0.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |--- tc_gs_precip_mm >  33.35
+|   |   |   |   |--- tc_gs_tmin_c <= 14.44
+|   |   |   |   |   |--- tc_annual_pet_mm <= 1566.55
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- tc_annual_pet_mm >  1566.55
+|   |   |   |   |   |   |--- pol_clay_pct <= 29.72
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- pol_clay_pct >  29.72
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- tc_gs_tmin_c >  14.44
+|   |   |   |   |   |--- tc_gs_soil_moisture_mm <= 15.15
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- tc_gs_soil_moisture_mm >  15.15
+|   |   |   |   |   |   |--- class: 0
+|   |   |--- tc_annual_pet_mm >  1619.56
+|   |   |   |--- tc_annual_aet_mm <= 396.69
+|   |   |   |   |--- class: 0
+|   |   |   |--- tc_annual_aet_mm >  396.69
+|   |   |   |   |--- class: 1
+|   |--- prev2_crop_group_cotton >  0.50
+|   |   |--- tc_gs_soil_moisture_mm <= 2.62
+|   |   |   |--- class: 1
+|   |   |--- tc_gs_soil_moisture_mm >  2.62
+|   |   |   |--- class: 1
+|--- tc_gs_tmin_c >  14.52
+|   |--- soil_sand_pct <= 46.50
+|   |   |--- prev2_crop_group_cotton <= 0.50
+|   |   |   |--- prev1_crop_group_cotton <= 0.50
+|   |   |   |   |--- prev2_crop_group_corn <= 0.50
+|   |   |   |   |   |--- tc_gs_precip_mm <= 639.42
+|   |   |   |   |   |   |--- elevation_m <= 350.50
+|   |   |   |   |   |   |   |--- prev2_crop_group_soybeans <= 0.50
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- prev2_crop_group_soybeans >  0.50
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- elevation_m >  350.50
+|   |   |   |   |   |   |   |--- tc_annual_pet_mm <= 1559.95
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- tc_annual_pet_mm >  1559.95
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- tc_gs_precip_mm >  639.42
+|   |   |   |   |   |   |--- pol_organic_matter_pct <= 0.77
+|   |   |   |   |   |   |   |--- tc_annual_aet_mm <= 945.78
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- tc_annual_aet_mm >  945.78
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- pol_organic_matter_pct >  0.77
+|   |   |   |   |   |   |   |--- pol_log10_ksat_cmhr <= -0.53
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- pol_log10_ksat_cmhr >  -0.53
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- prev2_crop_group_corn >  0.50
+|   |   |   |   |   |--- tc_gs_tmax_c <= 28.39
+|   |   |   |   |   |   |--- warmest_month_temperature_c <= 26.34
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- warmest_month_temperature_c >  26.34
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- tc_gs_tmax_c >  28.39
+|   |   |   |   |   |   |--- tc_gs_precip_mm <= 624.72
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- tc_gs_precip_mm >  624.72
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |--- prev1_crop_group_cotton >  0.50
+|   |   |   |   |--- soil_clay_pct <= 22.50
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- soil_clay_pct >  22.50
+|   |   |   |   |   |--- class: 1
+|   |   |--- prev2_crop_group_cotton >  0.50
+|   |   |   |--- tc_coldest_month_tmin_c <= 2.14
+|   |   |   |   |--- tc_annual_aet_mm <= 1015.09
+|   |   |   |   |   |--- slope_deg <= 3.59
+|   |   |   |   |   |   |--- pol_sand_pct <= 7.86
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- pol_sand_pct >  7.86
+|   |   |   |   |   |   |   |--- tc_gs_tmax_c <= 28.96
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- tc_gs_tmax_c >  28.96
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- slope_deg >  3.59
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- tc_annual_aet_mm >  1015.09
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- tc_coldest_month_tmin_c >  2.14
+|   |   |   |   |--- class: 1
+|   |--- soil_sand_pct >  46.50
+|   |   |--- tc_gs_precip_mm <= 226.83
+|   |   |   |--- tc_gs_soil_moisture_mm <= 0.92
+|   |   |   |   |--- class: 0
+|   |   |   |--- tc_gs_soil_moisture_mm >  0.92
+|   |   |   |   |--- class: 0
+|   |   |--- tc_gs_precip_mm >  226.83
+|   |   |   |--- tc_gdd10_normal <= 2353.70
+|   |   |   |   |--- class: 0
+|   |   |   |--- tc_gdd10_normal >  2353.70
+|   |   |   |   |--- tc_gs_tmin_c <= 19.73
+|   |   |   |   |   |--- tc_coldest_month_tmin_c <= -3.37
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- tc_coldest_month_tmin_c >  -3.37
+|   |   |   |   |   |   |--- pol_silt_pct <= 38.65
+|   |   |   |   |   |   |   |--- prev1_crop_group_cotton <= 0.50
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- prev1_crop_group_cotton >  0.50
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- pol_silt_pct >  38.65
+|   |   |   |   |   |   |   |--- prev2_crop_group_cotton <= 0.50
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- prev2_crop_group_cotton >  0.50
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- tc_gs_tmin_c >  19.73
+|   |   |   |   |   |--- class: 1

@@ -1,0 +1,43 @@
+component,class,full_nodes,full_depth,mdl_nodes,mdl_leaves,mdl_depth,mdl_nodes_removed_pct,pre_nodes,pre_depth
+group,Northern Plains,1943,40,649,325,23,66.6,339,16
+group,Irrigated Northwest,1543,41,463,232,29,70.0,131,8
+group,Corn Belt & Delta,1683,40,675,338,20,59.9,213,8
+group,Southern Plains grains,2005,43,911,456,25,54.6,451,12
+group,California perennials,65,22,47,24,17,27.7,45,16
+group,Southern cotton belt,449,29,153,77,13,65.9,83,8
+crop_in_group,canola,685,32,253,127,17,63.1,101,8
+crop_in_group,dry_beans,785,36,229,115,18,70.8,239,12
+crop_in_group,spring_wheat,901,40,323,162,19,64.2,89,8
+crop_in_group,sugarbeets,717,37,279,140,22,61.1,259,16
+crop_in_group,sunflower,569,26,281,141,19,50.6,77,8
+crop_in_group,alfalfa,253,23,71,36,13,71.9,57,8
+crop_in_group,barley,627,19,245,123,17,60.9,109,8
+crop_in_group,potatoes,641,27,201,101,16,68.6,113,14
+crop_in_group,corn,635,22,195,98,15,69.3,95,8
+crop_in_group,soybeans,751,27,243,122,18,67.6,103,8
+crop_in_group,rice,219,23,51,26,11,76.7,81,12
+crop_in_group,oats,393,22,173,87,15,56.0,101,11
+crop_in_group,sorghum,441,29,127,64,19,71.2,53,12
+crop_in_group,winter_wheat,561,31,187,94,22,66.7,67,8
+crop_in_group,almonds,19,6,3,2,1,84.2,11,3
+crop_in_group,grapes,19,6,3,2,1,84.2,11,3
+crop_in_group,cotton,429,24,133,67,12,69.0,61,8
+crop_in_group,peanuts,429,24,133,67,12,69.0,61,8
+crop_flat,canola,945,51,299,150,28,68.4,183,12
+crop_flat,dry_beans,1251,67,395,198,36,68.4,279,16
+crop_flat,spring_wheat,1433,52,495,248,28,65.5,425,16
+crop_flat,sugarbeets,1265,48,461,231,36,63.6,337,16
+crop_flat,sunflower,1015,50,371,186,20,63.4,195,12
+crop_flat,alfalfa,571,35,169,85,16,70.4,57,8
+crop_flat,barley,1373,49,375,188,28,72.7,371,16
+crop_flat,potatoes,1313,47,389,195,32,70.4,141,8
+crop_flat,corn,1715,60,649,325,22,62.2,211,8
+crop_flat,soybeans,1545,55,529,265,23,65.8,523,16
+crop_flat,rice,325,44,91,46,22,72.0,55,12
+crop_flat,oats,1327,61,629,315,35,52.6,417,16
+crop_flat,sorghum,729,50,207,104,20,71.6,219,16
+crop_flat,winter_wheat,1397,44,575,288,28,58.8,491,16
+crop_flat,almonds,45,9,23,12,7,48.9,17,5
+crop_flat,grapes,25,7,9,5,4,64.0,11,3
+crop_flat,cotton,1005,52,325,163,36,67.7,271,16
+crop_flat,peanuts,579,37,95,48,16,83.6,97,15

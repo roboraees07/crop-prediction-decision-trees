@@ -1,0 +1,103 @@
+Crop tree (within group): 'winter_wheat' vs rest  |  67 nodes, depth 8
+class 1 = winter_wheat, class 0 = other
+
+|--- prev1_crop_group_fallow_idle <= 0.50
+|   |--- prev2_crop_group_fallow_idle <= 0.50
+|   |   |--- prev2_crop_group_oats <= 0.50
+|   |   |   |--- tc_coldest_month_tmin_c <= -6.36
+|   |   |   |   |--- tc_gs_precip_mm <= 284.33
+|   |   |   |   |   |--- elevation_m <= 1309.00
+|   |   |   |   |   |   |--- pol_available_water_m3m3 <= 0.13
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- pol_available_water_m3m3 >  0.13
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- elevation_m >  1309.00
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- tc_gs_precip_mm >  284.33
+|   |   |   |   |   |--- prev1_crop_group_soybeans <= 0.50
+|   |   |   |   |   |   |--- tc_gs_tmin_c <= 14.57
+|   |   |   |   |   |   |   |--- gs_temperature_c <= 17.98
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- gs_temperature_c >  17.98
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- tc_gs_tmin_c >  14.57
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- prev1_crop_group_soybeans >  0.50
+|   |   |   |   |   |   |--- tc_coldest_month_tmin_c <= -10.33
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- tc_coldest_month_tmin_c >  -10.33
+|   |   |   |   |   |   |   |--- pol_bulk_density_gcm3 <= 1.34
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- pol_bulk_density_gcm3 >  1.34
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |--- tc_coldest_month_tmin_c >  -6.36
+|   |   |   |   |--- tc_annual_water_deficit_mm <= 1070.41
+|   |   |   |   |   |--- frost_days <= 34.50
+|   |   |   |   |   |   |--- hot_days_over35 <= 14.00
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- hot_days_over35 >  14.00
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- frost_days >  34.50
+|   |   |   |   |   |   |--- prev1_crop_group_winter_wheat <= 0.50
+|   |   |   |   |   |   |   |--- soil_bulk_density_kgm3 <= 1575.00
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- soil_bulk_density_kgm3 >  1575.00
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- prev1_crop_group_winter_wheat >  0.50
+|   |   |   |   |   |   |   |--- elevation_m <= 363.50
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- elevation_m >  363.50
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- tc_annual_water_deficit_mm >  1070.41
+|   |   |   |   |   |--- gs_rainfall_mm <= 354.17
+|   |   |   |   |   |   |--- prev2_crop_group_winter_wheat <= 0.50
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- prev2_crop_group_winter_wheat >  0.50
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- gs_rainfall_mm >  354.17
+|   |   |   |   |   |   |--- class: 0
+|   |   |--- prev2_crop_group_oats >  0.50
+|   |   |   |--- pol_silt_pct <= 46.99
+|   |   |   |   |--- warmest_month_temperature_c <= 20.63
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- warmest_month_temperature_c >  20.63
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- pol_silt_pct >  46.99
+|   |   |   |   |--- class: 0
+|   |--- prev2_crop_group_fallow_idle >  0.50
+|   |   |--- tc_gs_soil_moisture_mm <= 12.44
+|   |   |   |--- tc_gs_tmin_c <= 13.70
+|   |   |   |   |--- tc_coldest_month_tmin_c <= -9.01
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- tc_coldest_month_tmin_c >  -9.01
+|   |   |   |   |   |--- tc_gs_tmax_c <= 29.31
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- tc_gs_tmax_c >  29.31
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |--- tc_gs_tmin_c >  13.70
+|   |   |   |   |--- class: 0
+|   |   |--- tc_gs_soil_moisture_mm >  12.44
+|   |   |   |--- class: 1
+|--- prev1_crop_group_fallow_idle >  0.50
+|   |--- tc_annual_water_deficit_mm <= 1126.56
+|   |   |--- tc_gs_soil_moisture_mm <= 2.91
+|   |   |   |--- class: 1
+|   |   |--- tc_gs_soil_moisture_mm >  2.91
+|   |   |   |--- tc_gs_tmax_c <= 23.14
+|   |   |   |   |--- class: 1
+|   |   |   |--- tc_gs_tmax_c >  23.14
+|   |   |   |   |--- frost_days <= 83.50
+|   |   |   |   |   |--- slope_deg <= 1.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- slope_deg >  1.50
+|   |   |   |   |   |   |--- gs_humidity_pct <= 51.74
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- gs_humidity_pct >  51.74
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- frost_days >  83.50
+|   |   |   |   |   |--- annual_rainfall_mm <= 320.32
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- annual_rainfall_mm >  320.32
+|   |   |   |   |   |   |--- class: 1
+|   |--- tc_annual_water_deficit_mm >  1126.56
+|   |   |--- class: 1

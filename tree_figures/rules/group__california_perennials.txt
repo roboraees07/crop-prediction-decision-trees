@@ -1,0 +1,55 @@
+Group tree: 'California perennials' vs rest  |  45 nodes, depth 16
+class 1 = California perennials, class 0 = other
+
+|--- tc_gs_precip_mm <= 91.78
+|   |--- prev2_crop_group_rice <= 0.50
+|   |   |--- frost_days <= 40.00
+|   |   |   |--- gs_temperature_c <= 27.71
+|   |   |   |   |--- prev1_crop_group_alfalfa <= 0.50
+|   |   |   |   |   |--- prev1_crop_group_fallow_idle <= 0.50
+|   |   |   |   |   |   |--- prev1_crop_group_other_crop <= 0.50
+|   |   |   |   |   |   |   |--- prev1_crop_group_oats <= 0.50
+|   |   |   |   |   |   |   |   |--- prev1_crop_group_rice <= 0.50
+|   |   |   |   |   |   |   |   |   |--- prev1_crop_group_cotton <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- prev1_crop_group_winter_wheat <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 6
+|   |   |   |   |   |   |   |   |   |   |--- prev1_crop_group_winter_wheat >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |--- prev1_crop_group_cotton >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- prev1_crop_group_rice >  0.50
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- prev1_crop_group_oats >  0.50
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- prev1_crop_group_other_crop >  0.50
+|   |   |   |   |   |   |   |--- gs_humidity_pct <= 31.68
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- gs_humidity_pct >  31.68
+|   |   |   |   |   |   |   |   |--- tc_coldest_month_tmin_c <= 3.16
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- tc_coldest_month_tmin_c >  3.16
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- prev1_crop_group_fallow_idle >  0.50
+|   |   |   |   |   |   |--- pol_organic_matter_pct <= 0.76
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- pol_organic_matter_pct >  0.76
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- prev1_crop_group_alfalfa >  0.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- gs_temperature_c >  27.71
+|   |   |   |   |--- class: 0
+|   |   |--- frost_days >  40.00
+|   |   |   |--- class: 0
+|   |--- prev2_crop_group_rice >  0.50
+|   |   |--- class: 0
+|--- tc_gs_precip_mm >  91.78
+|   |--- prev1_crop_group_grapes <= 0.50
+|   |   |--- tc_gs_precip_mm <= 92.85
+|   |   |   |--- frost_free_days <= 190.00
+|   |   |   |   |--- class: 0
+|   |   |   |--- frost_free_days >  190.00
+|   |   |   |   |--- class: 1
+|   |   |--- tc_gs_precip_mm >  92.85
+|   |   |   |--- class: 0
+|   |--- prev1_crop_group_grapes >  0.50
+|   |   |--- class: 1

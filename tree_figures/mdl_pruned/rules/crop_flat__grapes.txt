@@ -1,0 +1,16 @@
+Crop tree (flat): 'grapes' vs rest | MDL post-pruned: 9 nodes, 5 leaves, depth 4
+class 1 = grapes, class 0 = other
+
+|--- prev1_crop_group_grapes <= 0.50
+|   |--- prev2_crop_group_grass_hay_pasture <= 0.50
+|   |   |--- class: 0
+|   |--- prev2_crop_group_grass_hay_pasture >  0.50
+|   |   |--- tc_gs_soil_moisture_mm <= 96.18
+|   |   |   |--- class: 0
+|   |   |--- tc_gs_soil_moisture_mm >  96.18
+|   |   |   |--- tc_gs_soil_moisture_mm <= 101.71
+|   |   |   |   |--- class: 1
+|   |   |   |--- tc_gs_soil_moisture_mm >  101.71
+|   |   |   |   |--- class: 0
+|--- prev1_crop_group_grapes >  0.50
+|   |--- class: 1

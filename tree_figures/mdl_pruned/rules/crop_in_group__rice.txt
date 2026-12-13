@@ -1,0 +1,79 @@
+Crop tree (within group): 'rice' vs rest | MDL post-pruned: 51 nodes, 26 leaves, depth 11
+class 1 = rice, class 0 = other
+
+|--- elevation_m <= 93.50
+|   |--- gs_humidity_pct <= 71.21
+|   |   |--- prev2_crop_group_corn <= 0.50
+|   |   |   |--- prev2_crop_group_soybeans <= 0.50
+|   |   |   |   |--- prev2_crop_group_cotton <= 0.50
+|   |   |   |   |   |--- prev1_crop_group_other_crop <= 0.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- prev1_crop_group_other_crop >  0.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- prev2_crop_group_cotton >  0.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- prev2_crop_group_soybeans >  0.50
+|   |   |   |   |--- elevation_m <= 29.50
+|   |   |   |   |   |--- tc_gs_tmax_c <= 30.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- tc_gs_tmax_c >  30.50
+|   |   |   |   |   |   |--- hot_days_over35 <= 59.50
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- hot_days_over35 >  59.50
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- elevation_m >  29.50
+|   |   |   |   |   |--- tc_annual_pet_mm <= 1257.96
+|   |   |   |   |   |   |--- tc_annual_water_deficit_mm <= 185.57
+|   |   |   |   |   |   |   |--- prev1_crop_group_rice <= 0.50
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- prev1_crop_group_rice >  0.50
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- tc_annual_water_deficit_mm >  185.57
+|   |   |   |   |   |   |   |--- prev1_crop_group_corn <= 0.50
+|   |   |   |   |   |   |   |   |--- pol_log10_ksat_cmhr <= -0.62
+|   |   |   |   |   |   |   |   |   |--- tc_annual_pet_mm <= 1244.39
+|   |   |   |   |   |   |   |   |   |   |--- prev1_crop_group_double_crop <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |--- prev1_crop_group_double_crop >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |--- tc_annual_pet_mm >  1244.39
+|   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |--- pol_log10_ksat_cmhr >  -0.62
+|   |   |   |   |   |   |   |   |   |--- soil_organic_carbon_gkg <= 3.88
+|   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |--- soil_organic_carbon_gkg >  3.88
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- prev1_crop_group_corn >  0.50
+|   |   |   |   |   |   |   |   |--- soil_bulk_density_kgm3 <= 1535.00
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- soil_bulk_density_kgm3 >  1535.00
+|   |   |   |   |   |   |   |   |   |--- slope_deg <= 2.47
+|   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |--- slope_deg >  2.47
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- tc_annual_pet_mm >  1257.96
+|   |   |   |   |   |   |--- class: 0
+|   |   |--- prev2_crop_group_corn >  0.50
+|   |   |   |--- elevation_m <= 52.50
+|   |   |   |   |--- hot_days_over35 <= 86.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- hot_days_over35 >  86.50
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- elevation_m >  52.50
+|   |   |   |   |--- pol_ph <= 6.11
+|   |   |   |   |   |--- prev1_crop_group_double_crop <= 0.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- prev1_crop_group_double_crop >  0.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- pol_ph >  6.11
+|   |   |   |   |   |--- class: 0
+|   |--- gs_humidity_pct >  71.21
+|   |   |--- prev2_crop_group_rice <= 0.50
+|   |   |   |--- class: 0
+|   |   |--- prev2_crop_group_rice >  0.50
+|   |   |   |--- class: 1
+|--- elevation_m >  93.50
+|   |--- prev2_crop_group_rice <= 0.50
+|   |   |--- class: 0
+|   |--- prev2_crop_group_rice >  0.50
+|   |   |--- class: 1

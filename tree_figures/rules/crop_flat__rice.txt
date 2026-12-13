@@ -1,0 +1,79 @@
+Crop tree (flat): 'rice' vs rest  |  55 nodes, depth 12
+class 1 = rice, class 0 = other
+
+|--- elevation_m <= 92.50
+|   |--- soil_sand_pct <= 37.50
+|   |   |--- prev1_crop_group_almonds <= 0.50
+|   |   |   |--- prev2_crop_group_cotton <= 0.50
+|   |   |   |   |--- prev1_crop_group_grapes <= 0.50
+|   |   |   |   |   |--- tc_gs_soil_moisture_mm <= 25.78
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- tc_gs_soil_moisture_mm >  25.78
+|   |   |   |   |   |   |--- prev1_crop_group_other_crop <= 0.50
+|   |   |   |   |   |   |   |--- tc_gdd10_normal <= 2334.91
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- tc_gdd10_normal >  2334.91
+|   |   |   |   |   |   |   |   |--- gs_humidity_pct <= 73.47
+|   |   |   |   |   |   |   |   |   |--- prev1_crop_group_cotton <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- prev2_crop_group_corn <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |   |--- prev2_crop_group_corn >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |--- prev1_crop_group_cotton >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- pol_clay_pct <= 20.30
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |--- pol_clay_pct >  20.30
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |--- gs_humidity_pct >  73.47
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- prev1_crop_group_other_crop >  0.50
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- prev1_crop_group_grapes >  0.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- prev2_crop_group_cotton >  0.50
+|   |   |   |   |--- class: 0
+|   |   |--- prev1_crop_group_almonds >  0.50
+|   |   |   |--- tc_coldest_month_tmin_c <= 3.56
+|   |   |   |   |--- soil_sand_pct <= 29.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- soil_sand_pct >  29.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- tc_coldest_month_tmin_c >  3.56
+|   |   |   |   |--- class: 1
+|   |--- soil_sand_pct >  37.50
+|   |   |--- prev2_crop_group_rice <= 0.50
+|   |   |   |--- tc_coldest_month_tmin_c <= -0.49
+|   |   |   |   |--- tc_annual_aet_mm <= 968.34
+|   |   |   |   |   |--- pol_sand_pct <= 8.63
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- pol_sand_pct >  8.63
+|   |   |   |   |   |   |--- pol_clay_pct <= 5.42
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- pol_clay_pct >  5.42
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- tc_annual_aet_mm >  968.34
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- tc_coldest_month_tmin_c >  -0.49
+|   |   |   |   |--- pol_log10_ksat_cmhr <= -0.44
+|   |   |   |   |   |--- tc_coldest_month_tmin_c <= 3.81
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- tc_coldest_month_tmin_c >  3.81
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- pol_log10_ksat_cmhr >  -0.44
+|   |   |   |   |   |--- pol_available_water_m3m3 <= 0.04
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- pol_available_water_m3m3 >  0.04
+|   |   |   |   |   |   |--- class: 0
+|   |   |--- prev2_crop_group_rice >  0.50
+|   |   |   |--- class: 1
+|--- elevation_m >  92.50
+|   |--- elevation_m <= 101.50
+|   |   |--- frost_free_days <= 225.50
+|   |   |   |--- class: 1
+|   |   |--- frost_free_days >  225.50
+|   |   |   |--- soil_organic_carbon_gkg <= 2.59
+|   |   |   |   |--- class: 0
+|   |   |   |--- soil_organic_carbon_gkg >  2.59
+|   |   |   |   |--- class: 0
+|   |--- elevation_m >  101.50
+|   |   |--- class: 0

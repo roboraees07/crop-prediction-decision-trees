@@ -1,0 +1,7 @@
+Crop tree (within group): 'grapes' vs rest | MDL post-pruned: 3 nodes, 2 leaves, depth 1
+class 1 = grapes, class 0 = other
+
+|--- prev1_crop_group_grapes <= 0.50
+|   |--- class: 0
+|--- prev1_crop_group_grapes >  0.50
+|   |--- class: 1

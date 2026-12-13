@@ -1,0 +1,421 @@
+Crop tree (within group): 'sugarbeets' vs rest | MDL post-pruned: 279 nodes, 140 leaves, depth 22
+class 1 = sugarbeets, class 0 = other
+
+|--- pol_ph <= 7.29
+|   |--- tc_coldest_month_tmin_c <= -9.78
+|   |   |--- elevation_m <= 316.50
+|   |   |   |--- prev1_crop_group_spring_wheat <= 0.50
+|   |   |   |   |--- tc_annual_pet_mm <= 834.60
+|   |   |   |   |   |--- tc_gs_soil_moisture_mm <= 74.52
+|   |   |   |   |   |   |--- tc_gs_vpd_kpa <= 0.83
+|   |   |   |   |   |   |   |--- prev1_crop_group_dry_beans <= 0.50
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- prev1_crop_group_dry_beans >  0.50
+|   |   |   |   |   |   |   |   |--- soil_field_capacity_pct <= 20.50
+|   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |--- soil_field_capacity_pct >  20.50
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- tc_gs_vpd_kpa >  0.83
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- tc_gs_soil_moisture_mm >  74.52
+|   |   |   |   |   |   |--- pol_ph <= 5.87
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- pol_ph >  5.87
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- tc_annual_pet_mm >  834.60
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- prev1_crop_group_spring_wheat >  0.50
+|   |   |   |   |--- class: 1
+|   |   |--- elevation_m >  316.50
+|   |   |   |--- elevation_m <= 423.50
+|   |   |   |   |--- tc_gs_tmax_c <= 21.82
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- tc_gs_tmax_c >  21.82
+|   |   |   |   |   |--- tc_gs_vpd_kpa <= 0.74
+|   |   |   |   |   |   |--- pol_silt_pct <= 38.83
+|   |   |   |   |   |   |   |--- pol_ph <= 6.27
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- pol_ph >  6.27
+|   |   |   |   |   |   |   |   |--- slope_deg <= 2.55
+|   |   |   |   |   |   |   |   |   |--- prev1_crop_group_soybeans <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |--- prev1_crop_group_soybeans >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- slope_deg >  2.55
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- pol_silt_pct >  38.83
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- tc_gs_vpd_kpa >  0.74
+|   |   |   |   |   |   |--- tc_gdd10_normal <= 1403.46
+|   |   |   |   |   |   |   |--- tc_annual_aet_mm <= 474.05
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- tc_annual_aet_mm >  474.05
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- tc_gdd10_normal >  1403.46
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |--- elevation_m >  423.50
+|   |   |   |   |--- tc_annual_water_deficit_mm <= 823.90
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- tc_annual_water_deficit_mm >  823.90
+|   |   |   |   |   |--- hot_days_over35 <= 21.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- hot_days_over35 >  21.50
+|   |   |   |   |   |   |--- class: 1
+|   |--- tc_coldest_month_tmin_c >  -9.78
+|   |   |--- prev1_crop_group_sugarbeets <= 0.50
+|   |   |   |--- tc_coldest_month_tmin_c <= -4.31
+|   |   |   |   |--- tc_gs_precip_mm <= 161.53
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- tc_gs_precip_mm >  161.53
+|   |   |   |   |   |--- prev2_crop_group_sugarbeets <= 0.50
+|   |   |   |   |   |   |--- tc_gs_tmin_c <= 8.81
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- tc_gs_tmin_c >  8.81
+|   |   |   |   |   |   |   |--- tc_annual_aet_mm <= 626.71
+|   |   |   |   |   |   |   |   |--- tc_annual_water_deficit_mm <= 176.33
+|   |   |   |   |   |   |   |   |   |--- prev1_crop_group_corn <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- frost_days <= 91.50
+|   |   |   |   |   |   |   |   |   |   |   |--- soil_field_capacity_pct <= 21.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |   |--- soil_field_capacity_pct >  21.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |   |--- frost_days >  91.50
+|   |   |   |   |   |   |   |   |   |   |   |--- prev1_crop_group_other_crop <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- prev2_crop_group_winter_wheat <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- pol_log10_ksat_cmhr <= 1.26
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- tc_gs_tmin_c <= 10.01
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- soil_sand_pct <= 38.00
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- soil_sand_pct >  38.00
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- tc_annual_pet_mm <= 761.44
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- frost_days <= 129.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- gs_rainfall_mm <= 554.52
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- gs_rainfall_mm >  554.52
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- tc_annual_pet_mm <= 751.36
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- tc_annual_pet_mm >  751.36
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- frost_days >  129.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- tc_annual_pet_mm >  761.44
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- tc_annual_water_deficit_mm <= 168.06
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- tc_annual_water_deficit_mm >  168.06
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- gs_rainfall_mm <= 408.01
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- gs_rainfall_mm >  408.01
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- tc_gs_tmin_c >  10.01
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- pol_log10_ksat_cmhr >  1.26
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |   |   |--- prev2_crop_group_winter_wheat >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- gs_rainfall_mm <= 535.30
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- gs_rainfall_mm >  535.30
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |   |   |--- prev1_crop_group_other_crop >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |--- prev1_crop_group_corn >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- soil_sand_pct <= 49.50
+|   |   |   |   |   |   |   |   |   |   |   |--- tc_annual_pet_mm <= 770.84
+|   |   |   |   |   |   |   |   |   |   |   |   |--- pol_clay_pct <= 16.27
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- soil_sand_pct <= 45.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- pol_available_water_m3m3 <= 0.09
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- gs_temperature_c <= 17.22
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- gs_temperature_c >  17.22
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- pol_available_water_m3m3 >  0.09
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- soil_sand_pct >  45.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |   |   |--- pol_clay_pct >  16.27
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- tc_annual_pet_mm <= 767.74
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- tc_gs_soil_moisture_mm <= 66.24
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- elevation_m <= 239.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- prev2_crop_group_fallow_idle <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- frost_days <= 103.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- frost_days <= 87.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- frost_days >  87.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- frost_days >  103.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- prev2_crop_group_fallow_idle >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- elevation_m >  239.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- soil_ph <= 6.45
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- soil_ph >  6.45
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- tc_gs_soil_moisture_mm >  66.24
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- tc_annual_pet_mm >  767.74
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |   |--- tc_annual_pet_mm >  770.84
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |   |--- soil_sand_pct >  49.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- tc_annual_water_deficit_mm >  176.33
+|   |   |   |   |   |   |   |   |   |--- prev2_crop_group_winter_wheat <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- tc_gs_vpd_kpa <= 0.79
+|   |   |   |   |   |   |   |   |   |   |   |--- gs_humidity_pct <= 71.00
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |   |--- gs_humidity_pct >  71.00
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |   |--- tc_gs_vpd_kpa >  0.79
+|   |   |   |   |   |   |   |   |   |   |   |--- soil_clay_pct <= 18.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- tc_gs_vpd_kpa <= 1.26
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- slope_deg <= 1.28
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- slope_deg >  1.28
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |   |   |   |--- tc_gs_vpd_kpa >  1.26
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |   |--- soil_clay_pct >  18.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |--- prev2_crop_group_winter_wheat >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- tc_annual_aet_mm >  626.71
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- prev2_crop_group_sugarbeets >  0.50
+|   |   |   |   |   |   |--- pol_clay_pct <= 20.14
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- pol_clay_pct >  20.14
+|   |   |   |   |   |   |   |--- pol_sand_pct <= 39.42
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- pol_sand_pct >  39.42
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |--- tc_coldest_month_tmin_c >  -4.31
+|   |   |   |   |--- class: 0
+|   |   |--- prev1_crop_group_sugarbeets >  0.50
+|   |   |   |--- class: 0
+|--- pol_ph >  7.29
+|   |--- frost_free_days <= 163.50
+|   |   |--- soil_clay_pct <= 37.50
+|   |   |   |--- tc_coldest_month_tmin_c <= -8.55
+|   |   |   |   |--- prev2_crop_group_soybeans <= 0.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- prev2_crop_group_soybeans >  0.50
+|   |   |   |   |   |--- pol_ph <= 7.71
+|   |   |   |   |   |   |--- elevation_m <= 241.50
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- elevation_m >  241.50
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- pol_ph >  7.71
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |--- tc_coldest_month_tmin_c >  -8.55
+|   |   |   |   |--- prev1_crop_group_winter_wheat <= 0.50
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- prev1_crop_group_winter_wheat >  0.50
+|   |   |   |   |   |--- class: 0
+|   |   |--- soil_clay_pct >  37.50
+|   |   |   |--- prev1_crop_group_spring_wheat <= 0.50
+|   |   |   |   |--- pol_available_water_m3m3 <= 0.16
+|   |   |   |   |   |--- prev1_crop_group_barley <= 0.50
+|   |   |   |   |   |   |--- soil_sand_pct <= 29.00
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- soil_sand_pct >  29.00
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- prev1_crop_group_barley >  0.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- pol_available_water_m3m3 >  0.16
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- prev1_crop_group_spring_wheat >  0.50
+|   |   |   |   |--- tc_coldest_month_tmin_c <= -20.38
+|   |   |   |   |   |--- prev2_crop_group_canola <= 0.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- prev2_crop_group_canola >  0.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- tc_coldest_month_tmin_c >  -20.38
+|   |   |   |   |   |--- class: 0
+|   |--- frost_free_days >  163.50
+|   |   |--- prev1_crop_group_sugarbeets <= 0.50
+|   |   |   |--- warmest_month_temperature_c <= 21.80
+|   |   |   |   |--- prev1_crop_group_winter_wheat <= 0.50
+|   |   |   |   |   |--- warmest_month_temperature_c <= 21.60
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- warmest_month_temperature_c >  21.60
+|   |   |   |   |   |   |--- prev1_crop_group_spring_wheat <= 0.50
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- prev1_crop_group_spring_wheat >  0.50
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- prev1_crop_group_winter_wheat >  0.50
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- warmest_month_temperature_c >  21.80
+|   |   |   |   |--- prev1_crop_group_soybeans <= 0.50
+|   |   |   |   |   |--- elevation_m <= 1552.00
+|   |   |   |   |   |   |--- prev1_crop_group_corn <= 0.50
+|   |   |   |   |   |   |   |--- tc_gdd10_normal <= 994.24
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- tc_gdd10_normal >  994.24
+|   |   |   |   |   |   |   |   |--- prev1_crop_group_dry_beans <= 0.50
+|   |   |   |   |   |   |   |   |   |--- prev1_crop_group_fallow_idle <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- elevation_m <= 1432.00
+|   |   |   |   |   |   |   |   |   |   |   |--- gs_rainfall_mm <= 15.32
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |   |--- gs_rainfall_mm >  15.32
+|   |   |   |   |   |   |   |   |   |   |   |   |--- prev1_crop_group_sunflower <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- soil_sand_pct <= 59.00
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- prev2_crop_group_sugarbeets <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- prev1_crop_group_grass_hay_pasture <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- pol_silt_pct <= 38.90
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- annual_rainfall_mm <= 507.27
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- gs_humidity_pct <= 36.86
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- gs_humidity_pct >  36.86
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- soil_organic_carbon_gkg <= 3.35
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- soil_organic_carbon_gkg >  3.35
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- pol_sand_pct <= 49.99
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- pol_sand_pct >  49.99
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- annual_rainfall_mm >  507.27
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- pol_silt_pct >  38.90
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- tc_gdd10_normal <= 1011.10
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- tc_gdd10_normal >  1011.10
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- frost_days <= 141.00
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- gs_temperature_c <= 19.42
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- gs_rainfall_mm <= 347.59
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- gs_rainfall_mm >  347.59
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- gs_temperature_c >  19.42
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- soil_sand_pct <= 27.00
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- soil_sand_pct >  27.00
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- soil_clay_pct <= 19.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- soil_clay_pct >  19.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- frost_days >  141.00
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- prev1_crop_group_grass_hay_pasture >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- prev2_crop_group_sugarbeets >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- gs_humidity_pct <= 64.22
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- pol_sand_pct <= 6.20
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- pol_sand_pct >  6.20
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- gs_humidity_pct >  64.22
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- soil_sand_pct >  59.00
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |   |   |--- prev1_crop_group_sunflower >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |--- elevation_m >  1432.00
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |--- prev1_crop_group_fallow_idle >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- elevation_m <= 270.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |   |--- elevation_m >  270.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- prev1_crop_group_dry_beans >  0.50
+|   |   |   |   |   |   |   |   |   |--- prev2_crop_group_sugarbeets <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- soil_sand_pct <= 36.50
+|   |   |   |   |   |   |   |   |   |   |   |--- prev2_crop_group_alfalfa <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- soil_sand_pct <= 12.00
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |   |   |--- soil_sand_pct >  12.00
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |   |   |--- prev2_crop_group_alfalfa >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |--- soil_sand_pct >  36.50
+|   |   |   |   |   |   |   |   |   |   |   |--- soil_bulk_density_kgm3 <= 1590.00
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |   |--- soil_bulk_density_kgm3 >  1590.00
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |--- prev2_crop_group_sugarbeets >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- prev1_crop_group_corn >  0.50
+|   |   |   |   |   |   |   |--- tc_gs_vpd_kpa <= 0.77
+|   |   |   |   |   |   |   |   |--- tc_gs_precip_mm <= 480.62
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- tc_gs_precip_mm >  480.62
+|   |   |   |   |   |   |   |   |   |--- pol_ph <= 7.50
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |--- pol_ph >  7.50
+|   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- tc_gs_vpd_kpa >  0.77
+|   |   |   |   |   |   |   |   |--- prev2_crop_group_sugarbeets <= 0.50
+|   |   |   |   |   |   |   |   |   |--- pol_organic_matter_pct <= 1.71
+|   |   |   |   |   |   |   |   |   |   |--- prev2_crop_group_dry_beans <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- pol_clay_pct <= 50.27
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |   |   |--- pol_clay_pct >  50.27
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |--- prev2_crop_group_dry_beans >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- tc_gs_tmin_c <= 10.15
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |   |--- tc_gs_tmin_c >  10.15
+|   |   |   |   |   |   |   |   |   |   |   |   |--- gs_temperature_c <= 17.00
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |   |   |--- gs_temperature_c >  17.00
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |--- pol_organic_matter_pct >  1.71
+|   |   |   |   |   |   |   |   |   |   |--- tc_annual_water_deficit_mm <= 330.20
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |--- tc_annual_water_deficit_mm >  330.20
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |--- prev2_crop_group_sugarbeets >  0.50
+|   |   |   |   |   |   |   |   |   |--- pol_clay_pct <= 14.72
+|   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |--- pol_clay_pct >  14.72
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- elevation_m >  1552.00
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- prev1_crop_group_soybeans >  0.50
+|   |   |   |   |   |--- tc_gs_tmax_c <= 22.67
+|   |   |   |   |   |   |--- slope_deg <= 1.37
+|   |   |   |   |   |   |   |--- gs_rainfall_mm <= 334.40
+|   |   |   |   |   |   |   |   |--- pol_ph <= 7.71
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- pol_ph >  7.71
+|   |   |   |   |   |   |   |   |   |--- pol_bulk_density_gcm3 <= 1.23
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |--- pol_bulk_density_gcm3 >  1.23
+|   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- gs_rainfall_mm >  334.40
+|   |   |   |   |   |   |   |   |--- elevation_m <= 278.50
+|   |   |   |   |   |   |   |   |   |--- pol_organic_matter_pct <= 1.55
+|   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |--- pol_organic_matter_pct >  1.55
+|   |   |   |   |   |   |   |   |   |   |--- pol_silt_pct <= 41.36
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |   |--- pol_silt_pct >  41.36
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- elevation_m >  278.50
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- slope_deg >  1.37
+|   |   |   |   |   |   |   |--- prev2_crop_group_soybeans <= 0.50
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- prev2_crop_group_soybeans >  0.50
+|   |   |   |   |   |   |   |   |--- pol_available_water_m3m3 <= 0.15
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- pol_available_water_m3m3 >  0.15
+|   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- tc_gs_tmax_c >  22.67
+|   |   |   |   |   |   |--- tc_gs_vpd_kpa <= 0.82
+|   |   |   |   |   |   |   |--- prev2_crop_group_spring_wheat <= 0.50
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- prev2_crop_group_spring_wheat >  0.50
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- tc_gs_vpd_kpa >  0.82
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |--- prev1_crop_group_sugarbeets >  0.50
+|   |   |   |--- tc_gdd10_normal <= 3154.32
+|   |   |   |   |--- elevation_m <= 1342.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- elevation_m >  1342.50
+|   |   |   |   |   |--- elevation_m <= 1367.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- elevation_m >  1367.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |--- tc_gdd10_normal >  3154.32
+|   |   |   |   |--- class: 1

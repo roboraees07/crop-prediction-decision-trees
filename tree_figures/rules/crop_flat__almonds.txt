@@ -1,0 +1,28 @@
+Crop tree (flat): 'almonds' vs rest  |  17 nodes, depth 5
+class 1 = almonds, class 0 = other
+
+|--- prev1_crop_group_almonds <= 0.50
+|   |--- hot_days_over35 <= 86.50
+|   |   |--- prev2_crop_group_sunflower <= 0.50
+|   |   |   |--- class: 0
+|   |   |--- prev2_crop_group_sunflower >  0.50
+|   |   |   |--- tc_gs_tmax_c <= 23.74
+|   |   |   |   |--- class: 0
+|   |   |   |--- tc_gs_tmax_c >  23.74
+|   |   |   |   |--- class: 0
+|   |--- hot_days_over35 >  86.50
+|   |   |--- gs_temperature_c <= 26.52
+|   |   |   |--- warmest_month_temperature_c <= 31.09
+|   |   |   |   |--- tc_gs_vpd_kpa <= 1.75
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- tc_gs_vpd_kpa >  1.75
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- warmest_month_temperature_c >  31.09
+|   |   |   |   |--- class: 0
+|   |   |--- gs_temperature_c >  26.52
+|   |   |   |--- class: 0
+|--- prev1_crop_group_almonds >  0.50
+|   |--- elevation_m <= 14.50
+|   |   |--- class: 1
+|   |--- elevation_m >  14.50
+|   |   |--- class: 1

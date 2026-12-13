@@ -1,0 +1,109 @@
+Crop tree (within group): 'alfalfa' vs rest | MDL post-pruned: 71 nodes, 36 leaves, depth 13
+class 1 = alfalfa, class 0 = other
+
+|--- prev1_crop_group_alfalfa <= 0.50
+|   |--- tc_gdd10_normal <= 1286.78
+|   |   |--- tc_gs_precip_mm <= 576.48
+|   |   |   |--- tc_coldest_month_tmin_c <= -6.08
+|   |   |   |   |--- soil_sand_pct <= 64.00
+|   |   |   |   |   |--- pol_ph <= 9.65
+|   |   |   |   |   |   |--- frost_days <= 106.50
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- frost_days >  106.50
+|   |   |   |   |   |   |   |--- pol_bulk_density_gcm3 <= 1.63
+|   |   |   |   |   |   |   |   |--- prev2_crop_group_alfalfa <= 0.50
+|   |   |   |   |   |   |   |   |   |--- tc_gs_precip_mm <= 97.80
+|   |   |   |   |   |   |   |   |   |   |--- tc_gs_precip_mm <= 96.77
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |--- tc_gs_precip_mm >  96.77
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |--- tc_gs_precip_mm >  97.80
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- prev2_crop_group_alfalfa >  0.50
+|   |   |   |   |   |   |   |   |   |--- pol_clay_pct <= 16.13
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |--- pol_clay_pct >  16.13
+|   |   |   |   |   |   |   |   |   |   |--- soil_ph <= 7.05
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |   |--- soil_ph >  7.05
+|   |   |   |   |   |   |   |   |   |   |   |--- prev1_crop_group_fallow_idle <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- soil_field_capacity_pct <= 31.00
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |   |   |--- soil_field_capacity_pct >  31.00
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |   |   |--- prev1_crop_group_fallow_idle >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- pol_bulk_density_gcm3 >  1.63
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- pol_ph >  9.65
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- soil_sand_pct >  64.00
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- tc_coldest_month_tmin_c >  -6.08
+|   |   |   |   |--- tc_gdd10_normal <= 1018.83
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- tc_gdd10_normal >  1018.83
+|   |   |   |   |   |--- class: 1
+|   |   |--- tc_gs_precip_mm >  576.48
+|   |   |   |--- class: 1
+|   |--- tc_gdd10_normal >  1286.78
+|   |   |--- gs_humidity_pct <= 23.88
+|   |   |   |--- class: 1
+|   |   |--- gs_humidity_pct >  23.88
+|   |   |   |--- tc_coldest_month_tmin_c <= -9.83
+|   |   |   |   |--- pol_available_water_m3m3 <= 0.12
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- pol_available_water_m3m3 >  0.12
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- tc_coldest_month_tmin_c >  -9.83
+|   |   |   |   |--- prev1_crop_group_other_crop <= 0.50
+|   |   |   |   |   |--- tc_gs_vpd_kpa <= 0.74
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- tc_gs_vpd_kpa >  0.74
+|   |   |   |   |   |   |--- pol_ph <= 8.07
+|   |   |   |   |   |   |   |--- soil_sand_pct <= 35.50
+|   |   |   |   |   |   |   |   |--- tc_gs_vpd_kpa <= 1.46
+|   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |--- tc_gs_vpd_kpa >  1.46
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- soil_sand_pct >  35.50
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- pol_ph >  8.07
+|   |   |   |   |   |   |   |--- pol_ph <= 8.20
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- pol_ph >  8.20
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- prev1_crop_group_other_crop >  0.50
+|   |   |   |   |   |--- tc_gs_precip_mm <= 465.87
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- tc_gs_precip_mm >  465.87
+|   |   |   |   |   |   |--- class: 0
+|--- prev1_crop_group_alfalfa >  0.50
+|   |--- tc_gs_tmax_c <= 20.43
+|   |   |--- pol_sand_pct <= 27.88
+|   |   |   |--- class: 1
+|   |   |--- pol_sand_pct >  27.88
+|   |   |   |--- class: 0
+|   |--- tc_gs_tmax_c >  20.43
+|   |   |--- tc_annual_aet_mm <= 270.60
+|   |   |   |--- tc_gdd10_normal <= 1259.35
+|   |   |   |   |--- warmest_month_temperature_c <= 27.21
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- warmest_month_temperature_c >  27.21
+|   |   |   |   |   |--- gs_humidity_pct <= 29.51
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- gs_humidity_pct >  29.51
+|   |   |   |   |   |   |--- pol_log10_ksat_cmhr <= 0.40
+|   |   |   |   |   |   |   |--- gs_rainfall_mm <= 123.99
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- gs_rainfall_mm >  123.99
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- pol_log10_ksat_cmhr >  0.40
+|   |   |   |   |   |   |   |--- soil_ph <= 7.65
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- soil_ph >  7.65
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |--- tc_gdd10_normal >  1259.35
+|   |   |   |   |--- class: 1
+|   |   |--- tc_annual_aet_mm >  270.60
+|   |   |   |--- class: 1

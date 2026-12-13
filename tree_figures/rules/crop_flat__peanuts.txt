@@ -1,0 +1,121 @@
+Crop tree (flat): 'peanuts' vs rest  |  97 nodes, depth 15
+class 1 = peanuts, class 0 = other
+
+|--- pol_ph <= 5.41
+|   |--- soil_sand_pct <= 47.50
+|   |   |--- tc_gs_precip_mm <= 625.95
+|   |   |   |--- pol_log10_ksat_cmhr <= -0.48
+|   |   |   |   |--- class: 0
+|   |   |   |--- pol_log10_ksat_cmhr >  -0.48
+|   |   |   |   |--- class: 0
+|   |   |--- tc_gs_precip_mm >  625.95
+|   |   |   |--- pol_clay_pct <= 15.45
+|   |   |   |   |--- elevation_m <= 50.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- elevation_m >  50.50
+|   |   |   |   |   |--- tc_annual_pet_mm <= 1225.80
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- tc_annual_pet_mm >  1225.80
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |--- pol_clay_pct >  15.45
+|   |   |   |   |--- frost_free_days <= 245.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- frost_free_days >  245.50
+|   |   |   |   |   |--- class: 0
+|   |--- soil_sand_pct >  47.50
+|   |   |--- gs_temperature_c <= 22.58
+|   |   |   |--- class: 0
+|   |   |--- gs_temperature_c >  22.58
+|   |   |   |--- prev1_crop_group_peanuts <= 0.50
+|   |   |   |   |--- tc_gdd10_normal <= 3075.64
+|   |   |   |   |   |--- annual_rainfall_mm <= 1139.35
+|   |   |   |   |   |   |--- pol_available_water_m3m3 <= 0.07
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- pol_available_water_m3m3 >  0.07
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- annual_rainfall_mm >  1139.35
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- tc_gdd10_normal >  3075.64
+|   |   |   |   |   |--- tc_annual_pet_mm <= 1331.17
+|   |   |   |   |   |   |--- tc_coldest_month_tmin_c <= 2.85
+|   |   |   |   |   |   |   |--- gs_temperature_c <= 24.74
+|   |   |   |   |   |   |   |   |--- pol_available_water_m3m3 <= 0.06
+|   |   |   |   |   |   |   |   |   |--- soil_bulk_density_kgm3 <= 1605.00
+|   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |--- soil_bulk_density_kgm3 >  1605.00
+|   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |--- pol_available_water_m3m3 >  0.06
+|   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- gs_temperature_c >  24.74
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- tc_coldest_month_tmin_c >  2.85
+|   |   |   |   |   |   |   |--- tc_annual_aet_mm <= 1027.47
+|   |   |   |   |   |   |   |   |--- pol_clay_pct <= 8.54
+|   |   |   |   |   |   |   |   |   |--- prev2_crop_group_peanuts <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- pol_bulk_density_gcm3 <= 1.63
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |   |--- pol_bulk_density_gcm3 >  1.63
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |--- prev2_crop_group_peanuts >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |--- pol_clay_pct >  8.54
+|   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- tc_annual_aet_mm >  1027.47
+|   |   |   |   |   |   |   |   |--- pol_bulk_density_gcm3 <= 1.62
+|   |   |   |   |   |   |   |   |   |--- frost_free_days <= 353.50
+|   |   |   |   |   |   |   |   |   |   |--- soil_field_capacity_pct <= 16.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |   |--- soil_field_capacity_pct >  16.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |   |   |   |   |   |--- frost_free_days >  353.50
+|   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |--- pol_bulk_density_gcm3 >  1.62
+|   |   |   |   |   |   |   |   |   |--- tc_coldest_month_tmin_c <= 4.12
+|   |   |   |   |   |   |   |   |   |   |--- prev2_crop_group_peanuts <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |   |--- prev2_crop_group_peanuts >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |--- tc_coldest_month_tmin_c >  4.12
+|   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- tc_annual_pet_mm >  1331.17
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |--- prev1_crop_group_peanuts >  0.50
+|   |   |   |   |--- tc_gs_tmin_c <= 18.24
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- tc_gs_tmin_c >  18.24
+|   |   |   |   |   |--- gs_humidity_pct <= 67.91
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- gs_humidity_pct >  67.91
+|   |   |   |   |   |   |--- prev2_crop_group_cotton <= 0.50
+|   |   |   |   |   |   |   |--- tc_gs_tmin_c <= 18.73
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- tc_gs_tmin_c >  18.73
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- prev2_crop_group_cotton >  0.50
+|   |   |   |   |   |   |   |--- pol_log10_ksat_cmhr <= 0.79
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- pol_log10_ksat_cmhr >  0.79
+|   |   |   |   |   |   |   |   |--- class: 1
+|--- pol_ph >  5.41
+|   |--- tc_annual_aet_mm <= 945.64
+|   |   |--- class: 0
+|   |--- tc_annual_aet_mm >  945.64
+|   |   |--- soil_sand_pct <= 39.50
+|   |   |   |--- tc_gs_soil_moisture_mm <= 49.71
+|   |   |   |   |--- class: 1
+|   |   |   |--- tc_gs_soil_moisture_mm >  49.71
+|   |   |   |   |--- soil_field_capacity_pct <= 21.50
+|   |   |   |   |   |--- frost_days <= 19.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- frost_days >  19.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- soil_field_capacity_pct >  21.50
+|   |   |   |   |   |--- class: 0
+|   |   |--- soil_sand_pct >  39.50
+|   |   |   |--- hot_days_over35 <= 15.00
+|   |   |   |   |--- tc_annual_pet_mm <= 1206.28
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- tc_annual_pet_mm >  1206.28
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- hot_days_over35 >  15.00
+|   |   |   |   |--- class: 0

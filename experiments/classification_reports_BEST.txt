@@ -1,0 +1,156 @@
+===== Exp01: Group: tree per group  ->  Crop: tree per crop (BEST features, 5-fold CV) =====
+              precision    recall  f1-score   support
+
+      canola      0.790     0.773     0.781      1298
+   dry_beans      0.681     0.673     0.677      1102
+spring_wheat      0.675     0.636     0.655      1202
+  sugarbeets      0.745     0.688     0.715      1391
+   sunflower      0.759     0.769     0.764      1200
+     alfalfa      0.881     0.921     0.900      1163
+      barley      0.657     0.672     0.665      1129
+    potatoes      0.666     0.767     0.713      1317
+        corn      0.675     0.677     0.676      1414
+    soybeans      0.721     0.694     0.707      1394
+        rice      0.927     0.953     0.940      1409
+        oats      0.694     0.547     0.612       922
+     sorghum      0.809     0.873     0.840      1146
+winter_wheat      0.746     0.652     0.696      1289
+     almonds      0.957     0.992     0.974      1364
+      grapes      0.998     0.998     0.998      1300
+      cotton      0.744     0.804     0.773      1199
+     peanuts      0.865     0.896     0.880      1358
+
+    accuracy                          0.782     22597
+   macro avg      0.777     0.777     0.776     22597
+weighted avg      0.781     0.782     0.780     22597
+
+===== Exp02: Group: tree per group  ->  Crop: random forest (BEST features, 5-fold CV) =====
+              precision    recall  f1-score   support
+
+      canola      0.814     0.830     0.822      1298
+   dry_beans      0.731     0.736     0.734      1102
+spring_wheat      0.730     0.657     0.692      1202
+  sugarbeets      0.795     0.735     0.764      1391
+   sunflower      0.795     0.816     0.805      1200
+     alfalfa      0.884     0.929     0.906      1163
+      barley      0.731     0.717     0.724      1129
+    potatoes      0.720     0.815     0.765      1317
+        corn      0.698     0.694     0.696      1414
+    soybeans      0.722     0.715     0.719      1394
+        rice      0.935     0.969     0.952      1409
+        oats      0.771     0.579     0.661       922
+     sorghum      0.830     0.870     0.850      1146
+winter_wheat      0.746     0.682     0.713      1289
+     almonds      0.972     0.992     0.982      1364
+      grapes      0.995     0.997     0.996      1300
+      cotton      0.771     0.792     0.782      1199
+     peanuts      0.860     0.948     0.902      1358
+
+    accuracy                          0.809     22597
+   macro avg      0.806     0.804     0.803     22597
+weighted avg      0.808     0.809     0.807     22597
+
+===== Exp03: Group: random forest   ->  Crop: tree per crop (BEST features, 5-fold CV) =====
+              precision    recall  f1-score   support
+
+      canola      0.787     0.787     0.787      1298
+   dry_beans      0.685     0.729     0.706      1102
+spring_wheat      0.685     0.688     0.686      1202
+  sugarbeets      0.759     0.732     0.745      1391
+   sunflower      0.793     0.797     0.795      1200
+     alfalfa      0.879     0.921     0.899      1163
+      barley      0.702     0.691     0.696      1129
+    potatoes      0.673     0.794     0.728      1317
+        corn      0.730     0.674     0.701      1414
+    soybeans      0.755     0.712     0.733      1394
+        rice      0.921     0.965     0.942      1409
+        oats      0.812     0.631     0.710       922
+     sorghum      0.794     0.897     0.843      1146
+winter_wheat      0.791     0.682     0.733      1289
+     almonds      0.981     0.995     0.988      1364
+      grapes      0.998     0.999     0.998      1300
+      cotton      0.809     0.796     0.803      1199
+     peanuts      0.869     0.897     0.883      1358
+
+    accuracy                          0.803     22597
+   macro avg      0.801     0.799     0.799     22597
+weighted avg      0.803     0.803     0.802     22597
+
+===== Exp04: Group: random forest   ->  Crop: random forest (BEST features, 5-fold CV) =====
+              precision    recall  f1-score   support
+
+      canola      0.811     0.850     0.830      1298
+   dry_beans      0.733     0.786     0.758      1102
+spring_wheat      0.734     0.697     0.715      1202
+  sugarbeets      0.790     0.778     0.784      1391
+   sunflower      0.823     0.844     0.833      1200
+     alfalfa      0.884     0.936     0.909      1163
+      barley      0.746     0.740     0.743      1129
+    potatoes      0.739     0.829     0.781      1317
+        corn      0.757     0.682     0.718      1414
+    soybeans      0.760     0.714     0.736      1394
+        rice      0.926     0.982     0.953      1409
+        oats      0.842     0.668     0.745       922
+     sorghum      0.813     0.894     0.852      1146
+winter_wheat      0.788     0.697     0.740      1289
+     almonds      0.991     0.995     0.993      1364
+      grapes      0.996     0.998     0.997      1300
+      cotton      0.854     0.788     0.820      1199
+     peanuts      0.861     0.948     0.903      1358
+
+    accuracy                          0.827     22597
+   macro avg      0.825     0.824     0.823     22597
+weighted avg      0.826     0.827     0.825     22597
+
+===== Exp05: Flat: tree per crop (18 binary trees) (BEST features, 5-fold CV) =====
+              precision    recall  f1-score   support
+
+      canola      0.758     0.808     0.782      1298
+   dry_beans      0.624     0.753     0.682      1102
+spring_wheat      0.672     0.630     0.650      1202
+  sugarbeets      0.775     0.702     0.737      1391
+   sunflower      0.791     0.787     0.789      1200
+     alfalfa      0.820     0.906     0.861      1163
+      barley      0.704     0.681     0.692      1129
+    potatoes      0.721     0.749     0.735      1317
+        corn      0.700     0.652     0.675      1414
+    soybeans      0.717     0.679     0.697      1394
+        rice      0.927     0.964     0.945      1409
+        oats      0.714     0.625     0.666       922
+     sorghum      0.803     0.866     0.834      1146
+winter_wheat      0.743     0.679     0.710      1289
+     almonds      0.997     0.994     0.996      1364
+      grapes      0.996     0.999     0.998      1300
+      cotton      0.831     0.756     0.792      1199
+     peanuts      0.853     0.930     0.890      1358
+
+    accuracy                          0.790     22597
+   macro avg      0.786     0.787     0.785     22597
+weighted avg      0.790     0.790     0.789     22597
+
+===== Exp06: Flat: random forest (18 crops) (BEST features, 5-fold CV) =====
+              precision    recall  f1-score   support
+
+      canola      0.811     0.847     0.829      1298
+   dry_beans      0.736     0.796     0.765      1102
+spring_wheat      0.730     0.699     0.714      1202
+  sugarbeets      0.778     0.782     0.780      1391
+   sunflower      0.831     0.853     0.842      1200
+     alfalfa      0.880     0.936     0.907      1163
+      barley      0.761     0.730     0.745      1129
+    potatoes      0.744     0.831     0.785      1317
+        corn      0.756     0.677     0.714      1414
+    soybeans      0.762     0.711     0.735      1394
+        rice      0.922     0.984     0.952      1409
+        oats      0.847     0.662     0.743       922
+     sorghum      0.814     0.896     0.853      1146
+winter_wheat      0.788     0.699     0.741      1289
+     almonds      0.998     0.995     0.996      1364
+      grapes      0.997     0.998     0.998      1300
+      cotton      0.860     0.802     0.830      1199
+     peanuts      0.859     0.948     0.902      1358
+
+    accuracy                          0.828     22597
+   macro avg      0.826     0.825     0.824     22597
+weighted avg      0.827     0.828     0.826     22597
+

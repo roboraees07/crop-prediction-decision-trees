@@ -1,0 +1,199 @@
+Group tree: 'Irrigated Northwest' vs rest  |  131 nodes, depth 8
+class 1 = Irrigated Northwest, class 0 = other
+
+|--- elevation_m <= 1045.50
+|   |--- prev1_crop_group_alfalfa <= 0.50
+|   |   |--- prev2_crop_group_potatoes <= 0.50
+|   |   |   |--- prev2_crop_group_barley <= 0.50
+|   |   |   |   |--- tc_annual_water_deficit_mm <= 103.38
+|   |   |   |   |   |--- gs_temperature_c <= 16.53
+|   |   |   |   |   |   |--- prev1_crop_group_potatoes <= 0.50
+|   |   |   |   |   |   |   |--- pol_ph <= 5.11
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- pol_ph >  5.11
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- prev1_crop_group_potatoes >  0.50
+|   |   |   |   |   |   |   |--- tc_gs_vpd_kpa <= 0.59
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- tc_gs_vpd_kpa >  0.59
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- gs_temperature_c >  16.53
+|   |   |   |   |   |   |--- gs_temperature_c <= 17.36
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- gs_temperature_c >  17.36
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- tc_annual_water_deficit_mm >  103.38
+|   |   |   |   |   |--- annual_rainfall_mm <= 386.98
+|   |   |   |   |   |   |--- tc_gdd10_normal <= 1802.34
+|   |   |   |   |   |   |   |--- tc_gs_precip_mm <= 242.43
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- tc_gs_precip_mm >  242.43
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- tc_gdd10_normal >  1802.34
+|   |   |   |   |   |   |   |--- tc_gs_tmax_c <= 33.10
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- tc_gs_tmax_c >  33.10
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- annual_rainfall_mm >  386.98
+|   |   |   |   |   |   |--- tc_annual_water_deficit_mm <= 146.32
+|   |   |   |   |   |   |   |--- pol_clay_pct <= 8.38
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- pol_clay_pct >  8.38
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- tc_annual_water_deficit_mm >  146.32
+|   |   |   |   |   |   |   |--- pol_clay_pct <= 2.13
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- pol_clay_pct >  2.13
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |--- prev2_crop_group_barley >  0.50
+|   |   |   |   |--- pol_available_water_m3m3 <= 0.13
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- pol_available_water_m3m3 >  0.13
+|   |   |   |   |   |--- class: 1
+|   |   |--- prev2_crop_group_potatoes >  0.50
+|   |   |   |--- annual_rainfall_mm <= 809.33
+|   |   |   |   |--- class: 0
+|   |   |   |--- annual_rainfall_mm >  809.33
+|   |   |   |   |--- elevation_m <= 286.00
+|   |   |   |   |   |--- slope_deg <= 2.29
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- slope_deg >  2.29
+|   |   |   |   |   |   |--- pol_available_water_m3m3 <= 0.10
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- pol_available_water_m3m3 >  0.10
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- elevation_m >  286.00
+|   |   |   |   |   |--- class: 1
+|   |--- prev1_crop_group_alfalfa >  0.50
+|   |   |--- tc_annual_aet_mm <= 57.31
+|   |   |   |--- class: 1
+|   |   |--- tc_annual_aet_mm >  57.31
+|   |   |   |--- tc_gs_tmax_c <= 27.75
+|   |   |   |   |--- pol_log10_ksat_cmhr <= 0.07
+|   |   |   |   |   |--- pol_clay_pct <= 28.65
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- pol_clay_pct >  28.65
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- pol_log10_ksat_cmhr >  0.07
+|   |   |   |   |   |--- slope_deg <= 3.91
+|   |   |   |   |   |   |--- soil_clay_pct <= 26.50
+|   |   |   |   |   |   |   |--- pol_available_water_m3m3 <= 0.08
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- pol_available_water_m3m3 >  0.08
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- soil_clay_pct >  26.50
+|   |   |   |   |   |   |   |--- pol_log10_ksat_cmhr <= 0.28
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- pol_log10_ksat_cmhr >  0.28
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- slope_deg >  3.91
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |--- tc_gs_tmax_c >  27.75
+|   |   |   |   |--- soil_organic_carbon_gkg <= 2.59
+|   |   |   |   |   |--- pol_log10_ksat_cmhr <= 0.19
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- pol_log10_ksat_cmhr >  0.19
+|   |   |   |   |   |   |--- tc_gs_tmin_c <= 14.63
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- tc_gs_tmin_c >  14.63
+|   |   |   |   |   |   |   |--- gs_rainfall_mm <= 74.74
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- gs_rainfall_mm >  74.74
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- soil_organic_carbon_gkg >  2.59
+|   |   |   |   |   |--- class: 1
+|--- elevation_m >  1045.50
+|   |--- tc_gs_tmin_c <= 8.56
+|   |   |--- prev1_crop_group_potatoes <= 0.50
+|   |   |   |--- frost_days <= 157.50
+|   |   |   |   |--- tc_annual_aet_mm <= 325.32
+|   |   |   |   |   |--- prev2_crop_group_potatoes <= 0.50
+|   |   |   |   |   |   |--- gs_rainfall_mm <= 231.47
+|   |   |   |   |   |   |   |--- pol_clay_pct <= 14.78
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- pol_clay_pct >  14.78
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- gs_rainfall_mm >  231.47
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- prev2_crop_group_potatoes >  0.50
+|   |   |   |   |   |   |--- tc_annual_water_deficit_mm <= 939.00
+|   |   |   |   |   |   |   |--- prev1_crop_group_sugarbeets <= 0.50
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- prev1_crop_group_sugarbeets >  0.50
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- tc_annual_water_deficit_mm >  939.00
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- tc_annual_aet_mm >  325.32
+|   |   |   |   |   |--- prev1_crop_group_alfalfa <= 0.50
+|   |   |   |   |   |   |--- tc_gdd10_normal <= 1162.37
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- tc_gdd10_normal >  1162.37
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- prev1_crop_group_alfalfa >  0.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |--- frost_days >  157.50
+|   |   |   |   |--- tc_gs_tmax_c <= 24.77
+|   |   |   |   |   |--- prev2_crop_group_spring_wheat <= 0.50
+|   |   |   |   |   |   |--- tc_annual_pet_mm <= 867.05
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- tc_annual_pet_mm >  867.05
+|   |   |   |   |   |   |   |--- elevation_m <= 1392.00
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- elevation_m >  1392.00
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- prev2_crop_group_spring_wheat >  0.50
+|   |   |   |   |   |   |--- soil_organic_carbon_gkg <= 2.59
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- soil_organic_carbon_gkg >  2.59
+|   |   |   |   |   |   |   |--- elevation_m <= 1404.00
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- elevation_m >  1404.00
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- tc_gs_tmax_c >  24.77
+|   |   |   |   |   |--- warmest_month_temperature_c <= 26.10
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- warmest_month_temperature_c >  26.10
+|   |   |   |   |   |   |--- tc_annual_pet_mm <= 1124.01
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- tc_annual_pet_mm >  1124.01
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |--- prev1_crop_group_potatoes >  0.50
+|   |   |   |--- tc_gs_tmin_c <= 6.09
+|   |   |   |   |--- soil_field_capacity_pct <= 24.50
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- soil_field_capacity_pct >  24.50
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- tc_gs_tmin_c >  6.09
+|   |   |   |   |--- tc_gs_precip_mm <= 116.30
+|   |   |   |   |   |--- pol_available_water_m3m3 <= 0.10
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- pol_available_water_m3m3 >  0.10
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- tc_gs_precip_mm >  116.30
+|   |   |   |   |   |--- tc_gs_soil_moisture_mm <= 6.70
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- tc_gs_soil_moisture_mm >  6.70
+|   |   |   |   |   |   |--- class: 0
+|   |--- tc_gs_tmin_c >  8.56
+|   |   |--- prev1_crop_group_alfalfa <= 0.50
+|   |   |   |--- tc_gs_precip_mm <= 211.40
+|   |   |   |   |--- class: 1
+|   |   |   |--- tc_gs_precip_mm >  211.40
+|   |   |   |   |--- pol_clay_pct <= 9.48
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- pol_clay_pct >  9.48
+|   |   |   |   |   |--- elevation_m <= 1477.00
+|   |   |   |   |   |   |--- pol_log10_ksat_cmhr <= 0.71
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- pol_log10_ksat_cmhr >  0.71
+|   |   |   |   |   |   |   |--- pol_sand_pct <= 75.96
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- pol_sand_pct >  75.96
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- elevation_m >  1477.00
+|   |   |   |   |   |   |--- class: 0
+|   |   |--- prev1_crop_group_alfalfa >  0.50
+|   |   |   |--- pol_log10_ksat_cmhr <= 0.44
+|   |   |   |   |--- class: 1
+|   |   |   |--- pol_log10_ksat_cmhr >  0.44
+|   |   |   |   |--- class: 1

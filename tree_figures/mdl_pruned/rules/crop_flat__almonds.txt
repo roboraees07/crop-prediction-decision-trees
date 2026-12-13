@@ -1,0 +1,37 @@
+Crop tree (flat): 'almonds' vs rest | MDL post-pruned: 23 nodes, 12 leaves, depth 7
+class 1 = almonds, class 0 = other
+
+|--- prev1_crop_group_almonds <= 0.50
+|   |--- prev2_crop_group_almonds <= 0.50
+|   |   |--- hot_days_over35 <= 86.50
+|   |   |   |--- prev2_crop_group_sunflower <= 0.50
+|   |   |   |   |--- class: 0
+|   |   |   |--- prev2_crop_group_sunflower >  0.50
+|   |   |   |   |--- gs_temperature_c <= 23.70
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- gs_temperature_c >  23.70
+|   |   |   |   |   |--- class: 1
+|   |   |--- hot_days_over35 >  86.50
+|   |   |   |--- tc_gs_tmin_c <= 13.64
+|   |   |   |   |--- tc_annual_water_deficit_mm <= 1276.03
+|   |   |   |   |   |--- prev2_crop_group_sunflower <= 0.50
+|   |   |   |   |   |   |--- gs_humidity_pct <= 25.62
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- gs_humidity_pct >  25.62
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- prev2_crop_group_sunflower >  0.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- tc_annual_water_deficit_mm >  1276.03
+|   |   |   |   |   |--- frost_free_days <= 347.00
+|   |   |   |   |   |   |--- soil_clay_pct <= 20.50
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- soil_clay_pct >  20.50
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- frost_free_days >  347.00
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |--- tc_gs_tmin_c >  13.64
+|   |   |   |   |--- class: 0
+|   |--- prev2_crop_group_almonds >  0.50
+|   |   |--- class: 1
+|--- prev1_crop_group_almonds >  0.50
+|   |--- class: 1

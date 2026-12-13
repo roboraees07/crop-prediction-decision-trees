@@ -1,0 +1,79 @@
+Crop tree (within group): 'sorghum' vs rest  |  53 nodes, depth 12
+class 1 = sorghum, class 0 = other
+
+|--- prev2_crop_group_fallow_idle <= 0.50
+|   |--- tc_gs_tmax_c <= 26.08
+|   |   |--- tc_annual_pet_mm <= 1152.39
+|   |   |   |--- class: 0
+|   |   |--- tc_annual_pet_mm >  1152.39
+|   |   |   |--- class: 0
+|   |--- tc_gs_tmax_c >  26.08
+|   |   |--- tc_coldest_month_tmin_c <= -6.47
+|   |   |   |--- prev1_crop_group_fallow_idle <= 0.50
+|   |   |   |   |--- prev1_crop_group_soybeans <= 0.50
+|   |   |   |   |   |--- elevation_m <= 1165.00
+|   |   |   |   |   |   |--- tc_coldest_month_tmin_c <= -6.93
+|   |   |   |   |   |   |   |--- frost_days <= 105.50
+|   |   |   |   |   |   |   |   |--- pol_silt_pct <= 65.19
+|   |   |   |   |   |   |   |   |   |--- tc_annual_water_deficit_mm <= 964.78
+|   |   |   |   |   |   |   |   |   |   |--- tc_annual_pet_mm <= 1289.96
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |   |--- tc_annual_pet_mm >  1289.96
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |--- tc_annual_water_deficit_mm >  964.78
+|   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |--- pol_silt_pct >  65.19
+|   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- frost_days >  105.50
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- tc_coldest_month_tmin_c >  -6.93
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- elevation_m >  1165.00
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- prev1_crop_group_soybeans >  0.50
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- prev1_crop_group_fallow_idle >  0.50
+|   |   |   |   |--- tc_annual_water_deficit_mm <= 1022.44
+|   |   |   |   |   |--- frost_days <= 83.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- frost_days >  83.50
+|   |   |   |   |   |   |--- gs_humidity_pct <= 43.47
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- gs_humidity_pct >  43.47
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- tc_annual_water_deficit_mm >  1022.44
+|   |   |   |   |   |--- class: 0
+|   |   |--- tc_coldest_month_tmin_c >  -6.47
+|   |   |   |--- tc_annual_water_deficit_mm <= 559.85
+|   |   |   |   |--- class: 0
+|   |   |   |--- tc_annual_water_deficit_mm >  559.85
+|   |   |   |   |--- tc_gs_tmax_c <= 29.80
+|   |   |   |   |   |--- gs_rainfall_mm <= 292.05
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- gs_rainfall_mm >  292.05
+|   |   |   |   |   |   |--- prev1_crop_group_winter_wheat <= 0.50
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- prev1_crop_group_winter_wheat >  0.50
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- tc_gs_tmax_c >  29.80
+|   |   |   |   |   |--- tc_gs_tmin_c <= 15.71
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- tc_gs_tmin_c >  15.71
+|   |   |   |   |   |   |--- pol_silt_pct <= 27.40
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- pol_silt_pct >  27.40
+|   |   |   |   |   |   |   |--- class: 0
+|--- prev2_crop_group_fallow_idle >  0.50
+|   |--- tc_gs_soil_moisture_mm <= 10.50
+|   |   |--- elevation_m <= 1151.50
+|   |   |   |--- tc_gdd10_normal <= 2145.56
+|   |   |   |   |--- elevation_m <= 1006.50
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- elevation_m >  1006.50
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- tc_gdd10_normal >  2145.56
+|   |   |   |   |--- class: 1
+|   |   |--- elevation_m >  1151.50
+|   |   |   |--- class: 1
+|   |--- tc_gs_soil_moisture_mm >  10.50
+|   |   |--- class: 1

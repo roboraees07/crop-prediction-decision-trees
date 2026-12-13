@@ -1,0 +1,118 @@
+Crop tree (within group): 'rice' vs rest  |  81 nodes, depth 12
+class 1 = rice, class 0 = other
+
+|--- elevation_m <= 93.50
+|   |--- gs_humidity_pct <= 71.21
+|   |   |--- prev2_crop_group_corn <= 0.50
+|   |   |   |--- prev2_crop_group_soybeans <= 0.50
+|   |   |   |   |--- prev2_crop_group_rice <= 0.50
+|   |   |   |   |   |--- prev2_crop_group_fallow_idle <= 0.50
+|   |   |   |   |   |   |--- tc_coldest_month_tmin_c <= 3.22
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- tc_coldest_month_tmin_c >  3.22
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- prev2_crop_group_fallow_idle >  0.50
+|   |   |   |   |   |   |--- tc_gdd10_normal <= 3041.96
+|   |   |   |   |   |   |   |--- tc_gs_tmin_c <= 17.61
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- tc_gs_tmin_c >  17.61
+|   |   |   |   |   |   |   |   |--- tc_coldest_month_tmin_c <= -0.52
+|   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |--- tc_coldest_month_tmin_c >  -0.52
+|   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- tc_gdd10_normal >  3041.96
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- prev2_crop_group_rice >  0.50
+|   |   |   |   |   |--- soil_bulk_density_kgm3 <= 1585.00
+|   |   |   |   |   |   |--- pol_available_water_m3m3 <= 0.15
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- pol_available_water_m3m3 >  0.15
+|   |   |   |   |   |   |   |--- pol_available_water_m3m3 <= 0.15
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- pol_available_water_m3m3 >  0.15
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- soil_bulk_density_kgm3 >  1585.00
+|   |   |   |   |   |   |--- pol_ph <= 6.88
+|   |   |   |   |   |   |   |--- tc_gs_tmax_c <= 28.73
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- tc_gs_tmax_c >  28.73
+|   |   |   |   |   |   |   |   |--- soil_clay_pct <= 20.50
+|   |   |   |   |   |   |   |   |   |--- pol_silt_pct <= 72.63
+|   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |--- pol_silt_pct >  72.63
+|   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |--- soil_clay_pct >  20.50
+|   |   |   |   |   |   |   |   |   |--- prev1_crop_group_rice <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |--- prev1_crop_group_rice >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- pol_available_water_m3m3 <= 0.14
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |   |--- pol_available_water_m3m3 >  0.14
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- pol_ph >  6.88
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |--- prev2_crop_group_soybeans >  0.50
+|   |   |   |   |--- elevation_m <= 29.50
+|   |   |   |   |   |--- tc_gs_tmax_c <= 30.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- tc_gs_tmax_c >  30.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- elevation_m >  29.50
+|   |   |   |   |   |--- tc_gs_precip_mm <= 640.40
+|   |   |   |   |   |   |--- gs_humidity_pct <= 69.82
+|   |   |   |   |   |   |   |--- tc_gs_tmax_c <= 30.00
+|   |   |   |   |   |   |   |   |--- prev1_crop_group_corn <= 0.50
+|   |   |   |   |   |   |   |   |   |--- elevation_m <= 60.50
+|   |   |   |   |   |   |   |   |   |   |--- tc_gs_tmax_c <= 29.38
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |   |--- tc_gs_tmax_c >  29.38
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |--- elevation_m >  60.50
+|   |   |   |   |   |   |   |   |   |   |--- annual_rainfall_mm <= 1341.82
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |   |--- annual_rainfall_mm >  1341.82
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |--- prev1_crop_group_corn >  0.50
+|   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- tc_gs_tmax_c >  30.00
+|   |   |   |   |   |   |   |   |--- tc_gs_tmax_c <= 30.32
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- tc_gs_tmax_c >  30.32
+|   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- gs_humidity_pct >  69.82
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- tc_gs_precip_mm >  640.40
+|   |   |   |   |   |   |--- frost_days <= 38.00
+|   |   |   |   |   |   |   |--- soil_bulk_density_kgm3 <= 1575.00
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- soil_bulk_density_kgm3 >  1575.00
+|   |   |   |   |   |   |   |   |--- gs_rainfall_mm <= 524.17
+|   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |--- gs_rainfall_mm >  524.17
+|   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- frost_days >  38.00
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |--- prev2_crop_group_corn >  0.50
+|   |   |   |--- elevation_m <= 52.50
+|   |   |   |   |--- no_autumn_frost <= 0.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- no_autumn_frost >  0.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- elevation_m >  52.50
+|   |   |   |   |--- elevation_m <= 70.50
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- elevation_m >  70.50
+|   |   |   |   |   |--- class: 0
+|   |--- gs_humidity_pct >  71.21
+|   |   |--- tc_gdd10_normal <= 3524.54
+|   |   |   |--- pol_bulk_density_gcm3 <= 1.35
+|   |   |   |   |--- class: 0
+|   |   |   |--- pol_bulk_density_gcm3 >  1.35
+|   |   |   |   |--- class: 0
+|   |   |--- tc_gdd10_normal >  3524.54
+|   |   |   |--- class: 1
+|--- elevation_m >  93.50
+|   |--- elevation_m <= 101.50
+|   |   |--- class: 0
+|   |--- elevation_m >  101.50
+|   |   |--- class: 0

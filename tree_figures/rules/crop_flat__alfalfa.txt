@@ -1,0 +1,88 @@
+Crop tree (flat): 'alfalfa' vs rest  |  57 nodes, depth 8
+class 1 = alfalfa, class 0 = other
+
+|--- prev1_crop_group_alfalfa <= 0.50
+|   |--- gs_humidity_pct <= 24.06
+|   |   |--- class: 1
+|   |--- gs_humidity_pct >  24.06
+|   |   |--- prev2_crop_group_alfalfa <= 0.50
+|   |   |   |--- pol_ph <= 8.07
+|   |   |   |   |--- tc_annual_aet_mm <= 222.20
+|   |   |   |   |   |--- soil_ph <= 7.15
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- soil_ph >  7.15
+|   |   |   |   |   |   |--- tc_annual_aet_mm <= 220.76
+|   |   |   |   |   |   |   |--- prev1_crop_group_corn <= 0.50
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- prev1_crop_group_corn >  0.50
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- tc_annual_aet_mm >  220.76
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- tc_annual_aet_mm >  222.20
+|   |   |   |   |   |--- tc_annual_water_deficit_mm <= 79.80
+|   |   |   |   |   |   |--- gs_rainfall_mm <= 639.02
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- gs_rainfall_mm >  639.02
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- tc_annual_water_deficit_mm >  79.80
+|   |   |   |   |   |   |--- tc_gs_tmin_c <= 5.98
+|   |   |   |   |   |   |   |--- tc_coldest_month_tmin_c <= -10.20
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- tc_coldest_month_tmin_c >  -10.20
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- tc_gs_tmin_c >  5.98
+|   |   |   |   |   |   |   |--- prev2_crop_group_corn <= 0.50
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- prev2_crop_group_corn >  0.50
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |--- pol_ph >  8.07
+|   |   |   |   |--- tc_gs_vpd_kpa <= 1.48
+|   |   |   |   |   |--- pol_sand_pct <= 41.79
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- pol_sand_pct >  41.79
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- tc_gs_vpd_kpa >  1.48
+|   |   |   |   |   |--- class: 1
+|   |   |--- prev2_crop_group_alfalfa >  0.50
+|   |   |   |--- tc_coldest_month_tmin_c <= -8.59
+|   |   |   |   |--- class: 0
+|   |   |   |--- tc_coldest_month_tmin_c >  -8.59
+|   |   |   |   |--- class: 1
+|--- prev1_crop_group_alfalfa >  0.50
+|   |--- elevation_m <= 44.50
+|   |   |--- class: 1
+|   |--- elevation_m >  44.50
+|   |   |--- tc_gs_tmax_c <= 21.47
+|   |   |   |--- class: 1
+|   |   |--- tc_gs_tmax_c >  21.47
+|   |   |   |--- tc_annual_aet_mm <= 270.60
+|   |   |   |   |--- tc_gdd10_normal <= 1259.35
+|   |   |   |   |   |--- warmest_month_temperature_c <= 26.92
+|   |   |   |   |   |   |--- soil_sand_pct <= 40.50
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- soil_sand_pct >  40.50
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- warmest_month_temperature_c >  26.92
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- tc_gdd10_normal >  1259.35
+|   |   |   |   |   |--- warmest_month_temperature_c <= 30.51
+|   |   |   |   |   |   |--- elevation_m <= 1176.00
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- elevation_m >  1176.00
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- warmest_month_temperature_c >  30.51
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |--- tc_annual_aet_mm >  270.60
+|   |   |   |   |--- tc_annual_pet_mm <= 1413.47
+|   |   |   |   |   |--- pol_log10_ksat_cmhr <= 0.07
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- pol_log10_ksat_cmhr >  0.07
+|   |   |   |   |   |   |--- frost_days <= 161.50
+|   |   |   |   |   |   |   |--- tc_annual_pet_mm <= 942.45
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- tc_annual_pet_mm >  942.45
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- frost_days >  161.50
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- tc_annual_pet_mm >  1413.47
+|   |   |   |   |   |--- class: 1

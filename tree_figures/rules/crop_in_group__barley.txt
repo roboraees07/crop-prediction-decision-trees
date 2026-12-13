@@ -1,0 +1,166 @@
+Crop tree (within group): 'barley' vs rest  |  109 nodes, depth 8
+class 1 = barley, class 0 = other
+
+|--- prev1_crop_group_alfalfa <= 0.50
+|   |--- prev2_crop_group_barley <= 0.50
+|   |   |--- pol_clay_pct <= 14.92
+|   |   |   |--- tc_gs_tmin_c <= 6.07
+|   |   |   |   |--- tc_annual_aet_mm <= 243.13
+|   |   |   |   |   |--- soil_bulk_density_kgm3 <= 1455.00
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- soil_bulk_density_kgm3 >  1455.00
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- tc_annual_aet_mm >  243.13
+|   |   |   |   |   |--- prev1_crop_group_spring_wheat <= 0.50
+|   |   |   |   |   |   |--- soil_clay_pct <= 25.50
+|   |   |   |   |   |   |   |--- pol_organic_matter_pct <= 0.91
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- pol_organic_matter_pct >  0.91
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- soil_clay_pct >  25.50
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- prev1_crop_group_spring_wheat >  0.50
+|   |   |   |   |   |   |--- pol_organic_matter_pct <= 0.77
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- pol_organic_matter_pct >  0.77
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |--- tc_gs_tmin_c >  6.07
+|   |   |   |   |--- tc_coldest_month_tmin_c <= -7.76
+|   |   |   |   |   |--- prev1_crop_group_barley <= 0.50
+|   |   |   |   |   |   |--- warmest_month_temperature_c <= 20.58
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- warmest_month_temperature_c >  20.58
+|   |   |   |   |   |   |   |--- soil_clay_pct <= 23.50
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- soil_clay_pct >  23.50
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- prev1_crop_group_barley >  0.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- tc_coldest_month_tmin_c >  -7.76
+|   |   |   |   |   |--- tc_gs_tmax_c <= 26.18
+|   |   |   |   |   |   |--- prev1_crop_group_barley <= 0.50
+|   |   |   |   |   |   |   |--- tc_annual_water_deficit_mm <= 941.58
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- tc_annual_water_deficit_mm >  941.58
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- prev1_crop_group_barley >  0.50
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- tc_gs_tmax_c >  26.18
+|   |   |   |   |   |   |--- class: 0
+|   |   |--- pol_clay_pct >  14.92
+|   |   |   |--- tc_gs_precip_mm <= 209.98
+|   |   |   |   |--- prev1_crop_group_sugarbeets <= 0.50
+|   |   |   |   |   |--- prev1_crop_group_barley <= 0.50
+|   |   |   |   |   |   |--- prev1_crop_group_spring_wheat <= 0.50
+|   |   |   |   |   |   |   |--- pol_log10_ksat_cmhr <= 0.35
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- pol_log10_ksat_cmhr >  0.35
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- prev1_crop_group_spring_wheat >  0.50
+|   |   |   |   |   |   |   |--- tc_gs_vpd_kpa <= 1.21
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- tc_gs_vpd_kpa >  1.21
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- prev1_crop_group_barley >  0.50
+|   |   |   |   |   |   |--- pol_log10_ksat_cmhr <= 0.39
+|   |   |   |   |   |   |   |--- tc_gs_vpd_kpa <= 1.22
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- tc_gs_vpd_kpa >  1.22
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- pol_log10_ksat_cmhr >  0.39
+|   |   |   |   |   |   |   |--- frost_days <= 152.50
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- frost_days >  152.50
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- prev1_crop_group_sugarbeets >  0.50
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- tc_gs_precip_mm >  209.98
+|   |   |   |   |--- tc_gs_precip_mm <= 364.35
+|   |   |   |   |   |--- pol_clay_pct <= 15.27
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- pol_clay_pct >  15.27
+|   |   |   |   |   |   |--- soil_sand_pct <= 29.50
+|   |   |   |   |   |   |   |--- soil_sand_pct <= 26.50
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- soil_sand_pct >  26.50
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- soil_sand_pct >  29.50
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- tc_gs_precip_mm >  364.35
+|   |   |   |   |   |--- class: 0
+|   |--- prev2_crop_group_barley >  0.50
+|   |   |--- pol_clay_pct <= 17.77
+|   |   |   |--- prev1_crop_group_barley <= 0.50
+|   |   |   |   |--- prev1_crop_group_potatoes <= 0.50
+|   |   |   |   |   |--- gs_rainfall_mm <= 157.06
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- gs_rainfall_mm >  157.06
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- prev1_crop_group_potatoes >  0.50
+|   |   |   |   |   |--- pol_organic_matter_pct <= 0.66
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- pol_organic_matter_pct >  0.66
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |--- prev1_crop_group_barley >  0.50
+|   |   |   |   |--- pol_organic_matter_pct <= 0.94
+|   |   |   |   |   |--- tc_coldest_month_tmin_c <= -10.11
+|   |   |   |   |   |   |--- tc_gs_soil_moisture_mm <= 13.84
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- tc_gs_soil_moisture_mm >  13.84
+|   |   |   |   |   |   |   |--- pol_available_water_m3m3 <= 0.12
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- pol_available_water_m3m3 >  0.12
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- tc_coldest_month_tmin_c >  -10.11
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- pol_organic_matter_pct >  0.94
+|   |   |   |   |   |--- tc_gs_vpd_kpa <= 1.04
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- tc_gs_vpd_kpa >  1.04
+|   |   |   |   |   |   |--- pol_available_water_m3m3 <= 0.13
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- pol_available_water_m3m3 >  0.13
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |--- pol_clay_pct >  17.77
+|   |   |   |--- hot_days_over35 <= 8.50
+|   |   |   |   |--- pol_silt_pct <= 54.64
+|   |   |   |   |   |--- pol_sand_pct <= 28.71
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- pol_sand_pct >  28.71
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- pol_silt_pct >  54.64
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- hot_days_over35 >  8.50
+|   |   |   |   |--- class: 1
+|--- prev1_crop_group_alfalfa >  0.50
+|   |--- tc_gdd10_normal <= 715.99
+|   |   |--- class: 0
+|   |--- tc_gdd10_normal >  715.99
+|   |   |--- tc_annual_aet_mm <= 297.28
+|   |   |   |--- tc_gs_tmax_c <= 25.54
+|   |   |   |   |--- tc_annual_pet_mm <= 1164.36
+|   |   |   |   |   |--- tc_coldest_month_tmin_c <= -10.80
+|   |   |   |   |   |   |--- pol_silt_pct <= 37.35
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- pol_silt_pct >  37.35
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- tc_coldest_month_tmin_c >  -10.80
+|   |   |   |   |   |   |--- tc_annual_aet_mm <= 221.45
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- tc_annual_aet_mm >  221.45
+|   |   |   |   |   |   |   |--- pol_organic_matter_pct <= 0.79
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- pol_organic_matter_pct >  0.79
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |--- tc_annual_pet_mm >  1164.36
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- tc_gs_tmax_c >  25.54
+|   |   |   |   |--- gs_temperature_c <= 31.19
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- gs_temperature_c >  31.19
+|   |   |   |   |   |--- class: 0
+|   |   |--- tc_annual_aet_mm >  297.28
+|   |   |   |--- tc_gs_tmin_c <= 5.16
+|   |   |   |   |--- class: 0
+|   |   |   |--- tc_gs_tmin_c >  5.16
+|   |   |   |   |--- class: 0

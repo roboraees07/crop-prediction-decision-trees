@@ -1,0 +1,202 @@
+Crop tree (within group): 'cotton' vs rest | MDL post-pruned: 133 nodes, 67 leaves, depth 12
+class 1 = cotton, class 0 = other
+
+|--- tc_gdd10_normal <= 3107.00
+|   |--- pol_ph <= 5.37
+|   |   |--- annual_rainfall_mm <= 1107.51
+|   |   |   |--- soil_sand_pct <= 49.50
+|   |   |   |   |--- gs_rainfall_mm <= 442.48
+|   |   |   |   |   |--- prev1_crop_group_peanuts <= 0.50
+|   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- prev1_crop_group_peanuts >  0.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- gs_rainfall_mm >  442.48
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- soil_sand_pct >  49.50
+|   |   |   |   |--- pol_bulk_density_gcm3 <= 1.48
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- pol_bulk_density_gcm3 >  1.48
+|   |   |   |   |   |--- tc_annual_water_deficit_mm <= 128.74
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- tc_annual_water_deficit_mm >  128.74
+|   |   |   |   |   |   |--- prev2_crop_group_peanuts <= 0.50
+|   |   |   |   |   |   |   |--- prev1_crop_group_peanuts <= 0.50
+|   |   |   |   |   |   |   |   |--- soil_clay_pct <= 17.00
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- soil_clay_pct >  17.00
+|   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- prev1_crop_group_peanuts >  0.50
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- prev2_crop_group_peanuts >  0.50
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |--- annual_rainfall_mm >  1107.51
+|   |   |   |--- tc_gs_precip_mm <= 629.62
+|   |   |   |   |--- tc_gs_vpd_kpa <= 1.13
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- tc_gs_vpd_kpa >  1.13
+|   |   |   |   |   |--- gs_humidity_pct <= 66.74
+|   |   |   |   |   |   |--- pol_ph <= 5.28
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- pol_ph >  5.28
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- gs_humidity_pct >  66.74
+|   |   |   |   |   |   |--- prev1_crop_group_peanuts <= 0.50
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- prev1_crop_group_peanuts >  0.50
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |--- tc_gs_precip_mm >  629.62
+|   |   |   |   |--- class: 1
+|   |--- pol_ph >  5.37
+|   |   |--- tc_gs_tmin_c <= 17.52
+|   |   |   |--- class: 1
+|   |   |--- tc_gs_tmin_c >  17.52
+|   |   |   |--- tc_gdd10_normal <= 2708.39
+|   |   |   |   |--- frost_free_days <= 241.50
+|   |   |   |   |   |--- pol_ph <= 6.46
+|   |   |   |   |   |   |--- tc_gs_vpd_kpa <= 1.14
+|   |   |   |   |   |   |   |--- soil_sand_pct <= 56.00
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- soil_sand_pct >  56.00
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- tc_gs_vpd_kpa >  1.14
+|   |   |   |   |   |   |   |--- prev1_crop_group_peanuts <= 0.50
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- prev1_crop_group_peanuts >  0.50
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- pol_ph >  6.46
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- frost_free_days >  241.50
+|   |   |   |   |   |--- class: 1
+|   |   |   |--- tc_gdd10_normal >  2708.39
+|   |   |   |   |--- class: 1
+|--- tc_gdd10_normal >  3107.00
+|   |--- soil_sand_pct <= 47.00
+|   |   |--- pol_bulk_density_gcm3 <= 1.51
+|   |   |   |--- class: 1
+|   |   |--- pol_bulk_density_gcm3 >  1.51
+|   |   |   |--- pol_ph <= 5.25
+|   |   |   |   |--- class: 0
+|   |   |   |--- pol_ph >  5.25
+|   |   |   |   |--- class: 1
+|   |--- soil_sand_pct >  47.00
+|   |   |--- prev1_crop_group_peanuts <= 0.50
+|   |   |   |--- tc_coldest_month_tmin_c <= 3.03
+|   |   |   |   |--- annual_rainfall_mm <= 1034.16
+|   |   |   |   |   |--- prev2_crop_group_peanuts <= 0.50
+|   |   |   |   |   |   |--- tc_gs_tmax_c <= 30.74
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- tc_gs_tmax_c >  30.74
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- prev2_crop_group_peanuts >  0.50
+|   |   |   |   |   |   |--- gs_temperature_c <= 24.69
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- gs_temperature_c >  24.69
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- annual_rainfall_mm >  1034.16
+|   |   |   |   |   |--- pol_available_water_m3m3 <= 0.10
+|   |   |   |   |   |   |--- pol_log10_ksat_cmhr <= 0.05
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- pol_log10_ksat_cmhr >  0.05
+|   |   |   |   |   |   |   |--- tc_gs_vpd_kpa <= 1.21
+|   |   |   |   |   |   |   |   |--- prev1_crop_group_double_crop <= 0.50
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- prev1_crop_group_double_crop >  0.50
+|   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- tc_gs_vpd_kpa >  1.21
+|   |   |   |   |   |   |   |   |--- soil_bulk_density_kgm3 <= 1595.00
+|   |   |   |   |   |   |   |   |   |--- soil_sand_pct <= 69.50
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |--- soil_sand_pct >  69.50
+|   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |--- soil_bulk_density_kgm3 >  1595.00
+|   |   |   |   |   |   |   |   |   |--- tc_gs_tmax_c <= 31.02
+|   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |--- tc_gs_tmax_c >  31.02
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- pol_available_water_m3m3 >  0.10
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |--- tc_coldest_month_tmin_c >  3.03
+|   |   |   |   |--- pol_ph <= 5.22
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- pol_ph >  5.22
+|   |   |   |   |   |--- tc_gdd10_normal <= 3562.90
+|   |   |   |   |   |   |--- prev2_crop_group_peanuts <= 0.50
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- prev2_crop_group_peanuts >  0.50
+|   |   |   |   |   |   |   |--- elevation_m <= 41.00
+|   |   |   |   |   |   |   |   |--- tc_gs_soil_moisture_mm <= 60.32
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- tc_gs_soil_moisture_mm >  60.32
+|   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- elevation_m >  41.00
+|   |   |   |   |   |   |   |   |--- tc_gs_soil_moisture_mm <= 48.70
+|   |   |   |   |   |   |   |   |   |--- pol_organic_matter_pct <= 0.60
+|   |   |   |   |   |   |   |   |   |   |--- tc_gs_vpd_kpa <= 1.18
+|   |   |   |   |   |   |   |   |   |   |   |--- soil_sand_pct <= 75.00
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |   |   |--- soil_sand_pct >  75.00
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |   |--- tc_gs_vpd_kpa >  1.18
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |--- pol_organic_matter_pct >  0.60
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- tc_gs_soil_moisture_mm >  48.70
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- tc_gdd10_normal >  3562.90
+|   |   |   |   |   |   |--- tc_gs_soil_moisture_mm <= 65.95
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- tc_gs_soil_moisture_mm >  65.95
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |--- prev1_crop_group_peanuts >  0.50
+|   |   |   |--- tc_coldest_month_tmin_c <= 4.50
+|   |   |   |   |--- hot_days_over35 <= 8.50
+|   |   |   |   |   |--- tc_gdd10_normal <= 3375.49
+|   |   |   |   |   |   |--- pol_log10_ksat_cmhr <= 0.93
+|   |   |   |   |   |   |   |--- tc_gs_vpd_kpa <= 1.23
+|   |   |   |   |   |   |   |   |--- tc_gs_precip_mm <= 929.13
+|   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |--- tc_gs_precip_mm >  929.13
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- tc_gs_vpd_kpa >  1.23
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- pol_log10_ksat_cmhr >  0.93
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |--- tc_gdd10_normal >  3375.49
+|   |   |   |   |   |   |--- tc_coldest_month_tmin_c <= 3.93
+|   |   |   |   |   |   |   |--- tc_gs_vpd_kpa <= 1.20
+|   |   |   |   |   |   |   |   |--- warmest_month_temperature_c <= 29.24
+|   |   |   |   |   |   |   |   |   |--- pol_sand_pct <= 78.28
+|   |   |   |   |   |   |   |   |   |   |--- tc_gs_tmin_c <= 18.55
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |   |--- tc_gs_tmin_c >  18.55
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |   |--- pol_sand_pct >  78.28
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- warmest_month_temperature_c >  29.24
+|   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- tc_gs_vpd_kpa >  1.20
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |--- tc_coldest_month_tmin_c >  3.93
+|   |   |   |   |   |   |   |--- tc_gs_vpd_kpa <= 1.13
+|   |   |   |   |   |   |   |   |--- soil_bulk_density_kgm3 <= 1545.00
+|   |   |   |   |   |   |   |   |   |--- slope_deg <= 5.77
+|   |   |   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |   |   |--- slope_deg >  5.77
+|   |   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |   |--- soil_bulk_density_kgm3 >  1545.00
+|   |   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- tc_gs_vpd_kpa >  1.13
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- hot_days_over35 >  8.50
+|   |   |   |   |   |--- soil_ph <= 6.05
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- soil_ph >  6.05
+|   |   |   |   |   |   |--- pol_ph <= 5.19
+|   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |--- pol_ph >  5.19
+|   |   |   |   |   |   |   |--- class: 1
+|   |   |   |--- tc_coldest_month_tmin_c >  4.50
+|   |   |   |   |--- gs_humidity_pct <= 79.19
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- gs_humidity_pct >  79.19
+|   |   |   |   |   |--- class: 1

@@ -1,0 +1,19 @@
+Crop tree (within group): 'grapes' vs rest  |  11 nodes, depth 3
+class 1 = grapes, class 0 = other
+
+|--- prev1_crop_group_grapes <= 0.50
+|   |--- warmest_month_temperature_c <= 25.52
+|   |   |--- class: 0
+|   |--- warmest_month_temperature_c >  25.52
+|   |   |--- class: 0
+|--- prev1_crop_group_grapes >  0.50
+|   |--- gs_humidity_pct <= 28.90
+|   |   |--- pol_silt_pct <= 17.97
+|   |   |   |--- class: 1
+|   |   |--- pol_silt_pct >  17.97
+|   |   |   |--- class: 1
+|   |--- gs_humidity_pct >  28.90
+|   |   |--- gs_temperature_c <= 18.73
+|   |   |   |--- class: 1
+|   |   |--- gs_temperature_c >  18.73
+|   |   |   |--- class: 1

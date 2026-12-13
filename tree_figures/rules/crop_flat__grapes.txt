@@ -1,0 +1,19 @@
+Crop tree (flat): 'grapes' vs rest  |  11 nodes, depth 3
+class 1 = grapes, class 0 = other
+
+|--- prev1_crop_group_grapes <= 0.50
+|   |--- prev2_crop_group_grass_hay_pasture <= 0.50
+|   |   |--- class: 0
+|   |--- prev2_crop_group_grass_hay_pasture >  0.50
+|   |   |--- tc_gs_tmax_c <= 30.15
+|   |   |   |--- class: 0
+|   |   |--- tc_gs_tmax_c >  30.15
+|   |   |   |--- class: 0
+|--- prev1_crop_group_grapes >  0.50
+|   |--- tc_annual_aet_mm <= 209.68
+|   |   |--- elevation_m <= 80.00
+|   |   |   |--- class: 1
+|   |   |--- elevation_m >  80.00
+|   |   |   |--- class: 1
+|   |--- tc_annual_aet_mm >  209.68
+|   |   |--- class: 1
