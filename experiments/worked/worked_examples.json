@@ -1,0 +1,473 @@
+{
+ "split_example": {
+  "group": "Corn Belt & Delta",
+  "N": 4217,
+  "N_rice": 1409,
+  "N_other": 2808,
+  "w_rice": 1.4964513839602556,
+  "w_other": 0.7508903133903134,
+  "feature": "elevation_m",
+  "threshold": 93.5,
+  "table": {
+   "class-weighted (used by the model)": {
+    "left (other, rice)": "211, 1405",
+    "right (other, rice)": "2597, 4",
+    "p(rice) parent": 0.5,
+    "p(rice) left": 0.9299242741198136,
+    "p(rice) right": 0.0030601527624335733,
+    "Gini parent": 0.5,
+    "Gini left": 0.13033023704510271,
+    "Gini right": 0.006101576455008528,
+    "Gini gain": 0.42729300620964356,
+    "Entropy parent": 1.0,
+    "Entropy left": 0.36620618151484896,
+    "Entropy right": 0.029967053798050623,
+    "Information gain": 0.7897577398230722,
+    "Split info": 0.9962256436380823,
+    "Gain ratio": 0.7927498603017114
+   },
+   "raw counts": {
+    "left (other, rice)": "211, 1405",
+    "right (other, rice)": "2597, 4",
+    "p(rice) parent": 0.33412378468105286,
+    "p(rice) left": 0.869430693069307,
+    "p(rice) right": 0.0015378700499807767,
+    "Gini parent": 0.44497016238292453,
+    "Gini left": 0.22704192603666296,
+    "Gini right": 0.0030710100113802152,
+    "Gini gain": 0.356071075469278,
+    "Entropy parent": 0.9190842580184069,
+    "Entropy left": 0.5589974468332543,
+    "Entropy right": 0.01658813658896421,
+    "Information gain": 0.694639008468861,
+    "Split info": 0.9602781891193943,
+    "Gain ratio": 0.7233726813121384
+   }
+  }
+ },
+ "brier_grid": [
+  {
+   "max_depth": 12,
+   "min_samples_leaf": 10,
+   "Brier (mean of 3 folds)": 0.03133,
+   "std": 0.00779
+  },
+  {
+   "max_depth": 16,
+   "min_samples_leaf": 10,
+   "Brier (mean of 3 folds)": 0.03151,
+   "std": 0.00746
+  },
+  {
+   "max_depth": 8,
+   "min_samples_leaf": 10,
+   "Brier (mean of 3 folds)": 0.03237,
+   "std": 0.0086
+  },
+  {
+   "max_depth": 12,
+   "min_samples_leaf": 30,
+   "Brier (mean of 3 folds)": 0.03263,
+   "std": 0.00466
+  },
+  {
+   "max_depth": 16,
+   "min_samples_leaf": 30,
+   "Brier (mean of 3 folds)": 0.03263,
+   "std": 0.00466
+  },
+  {
+   "max_depth": 8,
+   "min_samples_leaf": 30,
+   "Brier (mean of 3 folds)": 0.03265,
+   "std": 0.00468
+  },
+  {
+   "max_depth": 8,
+   "min_samples_leaf": 60,
+   "Brier (mean of 3 folds)": 0.03467,
+   "std": 0.00735
+  },
+  {
+   "max_depth": 12,
+   "min_samples_leaf": 60,
+   "Brier (mean of 3 folds)": 0.03467,
+   "std": 0.00735
+  },
+  {
+   "max_depth": 16,
+   "min_samples_leaf": 60,
+   "Brier (mean of 3 folds)": 0.03467,
+   "std": 0.00735
+  }
+ ],
+ "brier_best": {
+  "max_depth": 12,
+  "min_samples_leaf": 10
+ },
+ "hierarchy_example": {
+  "true": "soybeans",
+  "group_scores": {
+   "raw tree score s_g": {
+    "Northern Plains": 0.00424,
+    "Irrigated Northwest": 0.19156,
+    "Corn Belt & Delta": 0.97747,
+    "Southern Plains grains": 0.50179,
+    "California perennials": 0.0,
+    "Southern cotton belt": 0.0
+   },
+   "normalised P(g)": {
+    "Northern Plains": 0.00253,
+    "Irrigated Northwest": 0.11436,
+    "Corn Belt & Delta": 0.58355,
+    "Southern Plains grains": 0.29956,
+    "California perennials": 0.0,
+    "Southern cotton belt": 0.0
+   }
+  },
+  "crop_table": {
+   "group": {
+    "soybeans": "Corn Belt & Delta",
+    "corn": "Corn Belt & Delta",
+    "oats": "Southern Plains grains",
+    "winter_wheat": "Southern Plains grains",
+    "alfalfa": "Irrigated Northwest",
+    "barley": "Irrigated Northwest",
+    "dry_beans": "Northern Plains",
+    "sugarbeets": "Northern Plains"
+   },
+   "raw tree score s_c": {
+    "soybeans": 0.75896,
+    "corn": 0.57432,
+    "oats": 1.0,
+    "winter_wheat": 0.66367,
+    "alfalfa": 0.46839,
+    "barley": 0.19047,
+    "dry_beans": 0.99581,
+    "sugarbeets": 0.82855
+   },
+   "P(c | g)": {
+    "soybeans": 0.56924,
+    "corn": 0.43076,
+    "oats": 0.60108,
+    "winter_wheat": 0.39892,
+    "alfalfa": 0.71091,
+    "barley": 0.28909,
+    "dry_beans": 0.54584,
+    "sugarbeets": 0.45416
+   },
+   "P(g)": {
+    "soybeans": 0.58355,
+    "corn": 0.58355,
+    "oats": 0.29956,
+    "winter_wheat": 0.29956,
+    "alfalfa": 0.11436,
+    "barley": 0.11436,
+    "dry_beans": 0.00253,
+    "sugarbeets": 0.00253
+   },
+   "P(c) = P(g) x P(c|g)": {
+    "soybeans": 0.33218,
+    "corn": 0.25137,
+    "oats": 0.18006,
+    "winter_wheat": 0.1195,
+    "alfalfa": 0.0813,
+    "barley": 0.03306,
+    "dry_beans": 0.00138,
+    "sugarbeets": 0.00115
+   }
+  },
+  "fold1_acc": 0.7849557522123893
+ },
+ "metrics_fold1": {
+  "accuracy": 0.7849557522123893,
+  "correct": 3548,
+  "N": 4520,
+  "macro_f1": 0.7773593010310322,
+  "top2": 0.8904867256637168,
+  "oats": {
+   "TP": 92.0,
+   "FP": 33.0,
+   "FN": 93.0,
+   "precision": 0.736,
+   "recall": 0.4972972972972973,
+   "F1": 0.5935483870967743
+  },
+  "per_crop": [
+   {
+    "crop": "canola",
+    "TP": 206,
+    "FP": 63,
+    "FN": 53,
+    "precision": 0.7658,
+    "recall": 0.7954,
+    "F1": 0.7803
+   },
+   {
+    "crop": "dry_beans",
+    "TP": 153,
+    "FP": 79,
+    "FN": 67,
+    "precision": 0.6595,
+    "recall": 0.6955,
+    "F1": 0.677
+   },
+   {
+    "crop": "spring_wheat",
+    "TP": 137,
+    "FP": 61,
+    "FN": 104,
+    "precision": 0.6919,
+    "recall": 0.5685,
+    "F1": 0.6241
+   },
+   {
+    "crop": "sugarbeets",
+    "TP": 202,
+    "FP": 82,
+    "FN": 76,
+    "precision": 0.7113,
+    "recall": 0.7266,
+    "F1": 0.7189
+   },
+   {
+    "crop": "sunflower",
+    "TP": 182,
+    "FP": 57,
+    "FN": 58,
+    "precision": 0.7615,
+    "recall": 0.7583,
+    "F1": 0.7599
+   },
+   {
+    "crop": "alfalfa",
+    "TP": 207,
+    "FP": 21,
+    "FN": 26,
+    "precision": 0.9079,
+    "recall": 0.8884,
+    "F1": 0.898
+   },
+   {
+    "crop": "barley",
+    "TP": 152,
+    "FP": 88,
+    "FN": 74,
+    "precision": 0.6333,
+    "recall": 0.6726,
+    "F1": 0.6524
+   },
+   {
+    "crop": "potatoes",
+    "TP": 203,
+    "FP": 92,
+    "FN": 61,
+    "precision": 0.6881,
+    "recall": 0.7689,
+    "F1": 0.7263
+   },
+   {
+    "crop": "corn",
+    "TP": 195,
+    "FP": 83,
+    "FN": 88,
+    "precision": 0.7014,
+    "recall": 0.689,
+    "F1": 0.6952
+   },
+   {
+    "crop": "soybeans",
+    "TP": 200,
+    "FP": 67,
+    "FN": 78,
+    "precision": 0.7491,
+    "recall": 0.7194,
+    "F1": 0.7339
+   },
+   {
+    "crop": "rice",
+    "TP": 269,
+    "FP": 18,
+    "FN": 12,
+    "precision": 0.9373,
+    "recall": 0.9573,
+    "F1": 0.9472
+   },
+   {
+    "crop": "oats",
+    "TP": 92,
+    "FP": 33,
+    "FN": 93,
+    "precision": 0.736,
+    "recall": 0.4973,
+    "F1": 0.5935
+   },
+   {
+    "crop": "sorghum",
+    "TP": 203,
+    "FP": 40,
+    "FN": 27,
+    "precision": 0.8354,
+    "recall": 0.8826,
+    "F1": 0.8584
+   },
+   {
+    "crop": "winter_wheat",
+    "TP": 165,
+    "FP": 66,
+    "FN": 93,
+    "precision": 0.7143,
+    "recall": 0.6395,
+    "F1": 0.6748
+   },
+   {
+    "crop": "almonds",
+    "TP": 271,
+    "FP": 8,
+    "FN": 2,
+    "precision": 0.9713,
+    "recall": 0.9927,
+    "F1": 0.9819
+   },
+   {
+    "crop": "grapes",
+    "TP": 260,
+    "FP": 2,
+    "FN": 0,
+    "precision": 0.9924,
+    "recall": 1.0,
+    "F1": 0.9962
+   },
+   {
+    "crop": "cotton",
+    "TP": 200,
+    "FP": 71,
+    "FN": 40,
+    "precision": 0.738,
+    "recall": 0.8333,
+    "F1": 0.7828
+   },
+   {
+    "crop": "peanuts",
+    "TP": 251,
+    "FP": 41,
+    "FN": 20,
+    "precision": 0.8596,
+    "recall": 0.9262,
+    "F1": 0.8917
+   }
+  ]
+ },
+ "cv_example": {
+  "folds": [
+   0.78496,
+   0.78142,
+   0.78115,
+   0.78358,
+   0.77938
+  ],
+  "mean": 0.7820948717998931,
+  "std": 0.0021877378279995512,
+  "train_mean": 0.826370894508423
+ },
+ "pruning_example": {
+  "node": 16,
+  "n_weighted": 30.69057647823617,
+  "other": 3.754451566951567,
+  "rice": 26.936124911284605,
+  "feature": "tc_annual_water_deficit_mm",
+  "threshold": 225.82835388183594,
+  "k": 6,
+  "err_leaf": 3.754451566951566,
+  "err_subtree": 0.0,
+  "logN": 12.042001306279133,
+  "N": 4217,
+  "leaf_bits": 47.21111067359249,
+  "subtree_bits": 91.52764015034322,
+  "split_bits": 18.160491899505466,
+  "m": 83,
+  "values": 3530
+ },
+ "roc_example": {
+  "table": [
+   {
+    "threshold": 0.9,
+    "TP": 137,
+    "FP": 3,
+    "FN": 144,
+    "TN": 4236,
+    "TPR": 0.48754,
+    "FPR": 0.00071
+   },
+   {
+    "threshold": 0.7,
+    "TP": 217,
+    "FP": 4,
+    "FN": 64,
+    "TN": 4235,
+    "TPR": 0.77224,
+    "FPR": 0.00094
+   },
+   {
+    "threshold": 0.5,
+    "TP": 260,
+    "FP": 10,
+    "FN": 21,
+    "TN": 4229,
+    "TPR": 0.92527,
+    "FPR": 0.00236
+   },
+   {
+    "threshold": 0.3,
+    "TP": 273,
+    "FP": 24,
+    "FN": 8,
+    "TN": 4215,
+    "TPR": 0.97153,
+    "FPR": 0.00566
+   },
+   {
+    "threshold": 0.1,
+    "TP": 278,
+    "FP": 63,
+    "FN": 3,
+    "TN": 4176,
+    "TPR": 0.98932,
+    "FPR": 0.01486
+   },
+   {
+    "threshold": 0.02,
+    "TP": 279,
+    "FP": 114,
+    "FN": 2,
+    "TN": 4125,
+    "TPR": 0.99288,
+    "FPR": 0.02689
+   }
+  ],
+  "n_pos": 281,
+  "n_neg": 4239,
+  "rank_sum": 1228554.0,
+  "auc": 0.9981312318506598,
+  "macro_auc_fold1": 0.9632401283651834
+ },
+ "preprocess": {
+  "tex_before": {
+   "pol_clay_pct": 48.7593,
+   "pol_sand_pct": 9.3008,
+   "pol_silt_pct": 41.3506
+  },
+  "q99_om": 5.343677999999988,
+  "max_om": 83.1278,
+  "elev": 66.0,
+  "elev_mu": 545.1335925925925,
+  "elev_sd": 498.8444428035479,
+  "r_bulk_sat": -0.9996320005506942,
+  "pca": [
+   33.35,
+   22.99
+  ],
+  "sil6": 0.349,
+  "rf_max_features": 9
+ }
+}

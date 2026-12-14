@@ -2,3 +2,5 @@ __pycache__/
 *.pyc
 *_log.txt
 .ipynb_checkpoints/
+notebook_outputs/
+notebook_outputs_quick/
